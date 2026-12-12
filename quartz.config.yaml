@@ -25,25 +25,25 @@ configuration:
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#282a36"
-        lightgray: "#44475a"
-        gray: "#6272a4"
-        darkgray: "#f8f8f2"
-        dark: "#f8f8f2"
-        secondary: "#bd93f9"
-        tertiary: "#8be9fd"
-        highlight: rgba(189, 147, 249, 0.18)
-        textHighlight: "#f1fa8c55"
+        light: "#fbfcfd"
+        lightgray: "#d9dbe8"
+        gray: "#969dc0"
+        darkgray: "#1f295c"
+        dark: "#191c29"
+        secondary: "#1396a0"
+        tertiary: "#dc388f"
+        highlight: rgba(19, 150, 160, 0.15)
+        textHighlight: "#c67e3f40"
       darkMode:
-        light: "#282a36"
-        lightgray: "#44475a"
-        gray: "#6272a4"
-        darkgray: "#f8f8f2"
-        dark: "#f8f8f2"
-        secondary: "#bd93f9"
-        tertiary: "#8be9fd"
-        highlight: rgba(189, 147, 249, 0.18)
-        textHighlight: "#f1fa8c55"
+        light: "#1a1c23"
+        lightgray: "#303241"
+        gray: "#575c75"
+        darkgray: "#c3c8df"
+        dark: "#d3d5de"
+        secondary: "#18c1cd"
+        tertiary: "#ed5aa8"
+        highlight: rgba(24, 193, 205, 0.15)
+        textHighlight: "#da975d40"
 plugins:
   - source: github:quartz-community/note-properties
     enabled: true
@@ -71,8 +71,8 @@ plugins:
     enabled: true
     options:
       theme:
-        light: dracula
-        dark: dracula
+        light: github-light
+        dark: github-dark
       keepBackground: false
     order: 20
   - source: github:quartz-community/obsidian-flavored-markdown
