@@ -16,7 +16,6 @@ Executive summary of the knowledge base.
 Personal knowledge base following LYT (Linking Your Thinking) methodology with project-specific organization.
 
 ## Structure
-- **projects/**: Project-specific knowledge (agent, finance, claude-code)
 - **mocs/**: Maps of Content - shared concept hubs (Python, Claude, Event-Bus)
 - **entities/**: People, organizations, libraries
 - **concepts/**: Ideas, patterns, frameworks

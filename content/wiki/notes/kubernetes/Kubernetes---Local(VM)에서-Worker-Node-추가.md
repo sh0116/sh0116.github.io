@@ -54,7 +54,10 @@ kubeadm token create -h #도움말
 kubeadm token create --print-join-command #토큰 명령어
 --> 결과값을 새로 생성한 Node에 복붙해주면 된다
 ```
-![[_attachments/notion/Kubernetes---Local(VM)에서-Worker-Node-추가/245172a556d681f5a680ff5efab4ac7f.png]]
+```shell
+root@master0:~# kubeadm token create --print-join-command
+kubeadm join <MASTER_IP>:6443 --token <TOKEN> --discovery-token-ca-cert-hash sha256:<HASH>
+```
 
 ## 출처
 

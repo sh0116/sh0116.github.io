@@ -58,7 +58,7 @@ LLM 기술 흐름과 구현 포인트를 비교하기 위한 기술 노트입니
   - 음성(콜센터), 텍스트입력(챗봇, 이메일, SNS) 등 다양한 입력에 대해 대응할 수 있다.
 ## #3 NeMo Guardrails 예시
 ![[_attachments/notion/How-to-Safeguard-AI-Agents-for-Customer-Service-with-NVIDIA-NeMo-Guardrails---소개/245172a556d6815f8fe4eda0157e0773.png]]
-[NVIDIA Tech Blog](https://developer.nvidia.com/blog/how-to-safeguard-ai-agents-for-customer-service-with-nvidia-nemo-guardrails/?ncid=em-anno-992783&nvweb_e=RxdFu0-dUQxfxKZiwOIPm2US1XFESXCNkvQxVrppAtu3eU9W_ynGFRWI3DLCnxfVFhQ2u1nGF3P_2LjrG9McUQ&mkt_tok=MTU2LU9GTi03NDIAAAGYDtEl_8qTmVUYtgaCwaGLQ5KXC3j4dj6z8KOChtsSuTRmZHeW1dXqos3qNSefU_XvCQJBvBf_qf4A-XvoB1XlRx-G9iuSgNWOc5VvXku4nxMW0ZqD), figure 1
+[NVIDIA Tech Blog](https://developer.nvidia.com/blog/how-to-safeguard-ai-agents-for-customer-service-with-nvidia-nemo-guardrails/), figure 1
 ![[_attachments/notion/How-to-Safeguard-AI-Agents-for-Customer-Service-with-NVIDIA-NeMo-Guardrails---소개/245172a556d68111a86cce2f40dc0889.png]]
 - ContentSafety NIM : 부적절한 언어 탐지
   -  욕설, 폭언, 혐오 표현 등을 차단
