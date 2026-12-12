@@ -2,7 +2,7 @@
 type: index
 title: "Entity Index"
 created: 2026-05-31
-updated: 2026-05-31
+updated: 2026-12-13
 tags: [wiki, index, entities]
 status: developing
 public: true
@@ -12,10 +12,6 @@ public: true
 
 엔티티 인덱스는 사람, 조직, 제품, 도구, 프로토콜, 플랫폼처럼 고유명사에 가까운 대상을 모읍니다. 현재 매핑은 기존 노트의 `vendor/*`, `tech/*`, `tool/*`, `cloud/*`, `os/*`, `protocol/*`, `language/*`, `hardware/*` 태그를 기준으로 만들었습니다.
 
-## People
-
-- [[wiki/entities/Andrej-Karpathy|Andrej Karpathy]]
-
 ## Organizations And Vendors
 
 - [[wiki/entities/OpenAI|OpenAI]]
@@ -24,6 +20,9 @@ public: true
 - [[wiki/entities/AWS|AWS]]
 - [[wiki/entities/GitHub|GitHub]]
 - [[wiki/entities/Anthropic|Anthropic]]
+- [[wiki/entities/Google|Google]]
+- [[wiki/entities/Google-DeepMind|Google DeepMind]]
+- [[wiki/entities/Hugging-Face|Hugging Face]]
 
 ## Products, Tools, And Platforms
 
@@ -37,6 +36,7 @@ public: true
 - [[wiki/entities/SSH|SSH]]
 - [[wiki/entities/NVIDIA-DCGM|NVIDIA DCGM]]
 - [[wiki/entities/The-Model-Context-Protocol|The Model Context Protocol]]
+- [[wiki/entities/arXiv|arXiv]]
 
 ## Current Tag Mapping
 
@@ -53,8 +53,3 @@ public: true
 - `language/python`: [[wiki/entities/Python|Python]]
 - `protocol/ssh`: [[wiki/entities/SSH|SSH]]
 - `hardware/gpu`: [[wiki/entities/NVIDIA|NVIDIA]]
-
-## Needs Review
-
-- [[wiki/entities/Fast-Mode|Fast Mode]]는 독립 entity라기보다 Claude Code 기능처럼 보입니다. [[wiki/entities/Claude-Code|Claude Code]] 하위 항목으로 흡수할지 검토 대상입니다.
-- [[wiki/concepts/Transformer-Architecture|Transformer Architecture]]는 entity보다 concept에 더 적합해 concept 페이지로 정리했습니다.

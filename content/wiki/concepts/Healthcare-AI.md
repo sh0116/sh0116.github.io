@@ -2,21 +2,20 @@
 type: concept
 title: "Healthcare AI"
 created: 2026-06-04T10:57:30.420141+09:00
+updated: 2026-12-13
+tags: [concept, healthcare-ai]
 status: seed
 public: true
-tags:
-  - concept
-  - healthcare-ai
-  - ai-tech
-updated: 2026-07-07
 ---
 
 # Healthcare AI
 
-## Recent Signals
+Healthcare AI는 의료 영상 판독, 임상 문서 작성 보조, 진단과 치료 의사결정 지원, 신약 개발처럼 의료와 헬스케어 분야에 AI를 적용하는 영역입니다. 잘못된 판단이 환자에게 직접 영향을 줄 수 있어, 다른 분야보다 정확성, 책임 소재, 개인정보 보호에 대한 요구가 훨씬 엄격합니다. 그래서 모델 성능만큼 검증 절차와 규제 대응이 중요합니다.
 
-- [[wiki/sources/ai-tech-weekly/2026-W23|2026-W23]]
-- 의미: 의료 도메인은 agent 신뢰성, 책임 소재, UI 자동화 검증을 가장 엄격하게 요구하는 분야입니다.
-- 팔로업: 임상 workflow에 직접 적용 가능한지보다 benchmark 설계와 실패 사례 공개 여부를 먼저 봐야 합니다.
-- Toward Pre-Deployment Assurance for Enterprise AI Agents: Ontology-Grounded Simulation and Trust Certification (arXiv cs.AI)
+## 핵심 포인트
 
+- **주요 적용 분야**: 의료 영상 분석, 진료 기록 요약과 작성 보조, 환자 분류와 위험도 예측, 신약 후보 탐색 등이 있습니다.
+- **임상 검증**: 벤치마크 점수만으로는 부족하고, 실제 임상 환경과 다양한 환자 집단에서 성능을 확인해야 합니다.
+- **사람의 최종 판단**: 대부분의 활용은 의료진의 결정을 보조하는 형태이며, 최종 책임을 누가 지는지가 설계의 전제가 됩니다.
+- **데이터와 개인정보**: 의료 데이터는 민감 정보이므로 수집, 비식별화, 접근 통제에 대한 규정을 따라야 합니다.
+- **규제**: 진단이나 치료에 쓰이는 소프트웨어는 국가별 의료기기 규제의 적용을 받을 수 있습니다.

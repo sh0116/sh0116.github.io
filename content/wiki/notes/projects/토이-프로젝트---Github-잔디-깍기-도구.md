@@ -1,7 +1,7 @@
 ---
 source: knowledge-base
 origin: notion
-title: "토이 프로젝트 - Github 잔디 깍기 도구 "
+title: "토이 프로젝트 - Github 잔디 깎기 도구 "
 area: "프로젝트"
 tags: ["area/projects", "tool/github", "type/project"]
 created: "2025-08-04T06:05:00.000Z"
@@ -11,10 +11,10 @@ public: true
 notion_id: "245172a5-56d6-800f-b44b-f9a7321f1e1b"
 notion_url: "https://www.notion.so/Github-245172a556d6800fb44bf9a7321f1e1b"
 type: note
-updated: 2026-07-07
+updated: 2026-12-13
 ---
 
-# 토이 프로젝트 - Github 잔디 깍기 도구 
+# 토이 프로젝트 - Github 잔디 깎기 도구 
 
 ## 요약
 
@@ -24,7 +24,7 @@ updated: 2026-07-07
 
 ## 핵심 포인트
 
-- https://github.com/sh0116/GithubContributionVisualizer
+- GithubContributionVisualizer (저장소는 현재 공개되어 있지 않음)
 - Github Contribution Visualizer
 - 예시
 - Github Repo
@@ -43,7 +43,7 @@ updated: 2026-07-07
 위 사진은 노션에서 이미지 링크 임베드를 통해서 가져온 이미지이다. 실시간으로 링크에 접속하면 커밋 기록을 크롤링하여 이미지로 반환한다. 
 이 이미지는 연속으로 얼마나 잔디를 깍았는지 보여준다. 
 #### Github Repo
-- https://github.com/sh0116/GithubContributionVisualizer
+- GithubContributionVisualizer (저장소는 현재 공개되어 있지 않음)
 
 ## 출처
 

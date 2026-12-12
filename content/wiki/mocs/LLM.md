@@ -5,11 +5,14 @@ public: true
 type: moc
 title: "LLM"
 created: 2026-05-30
-updated: 2026-07-07
+updated: 2026-12-13
 tags: [moc, wiki]
+aliases: ["wiki/concepts/LLM"]
 ---
 
 # LLM
+
+LLM(Large Language Model, 대규모 언어 모델)은 방대한 텍스트로 다음 토큰을 예측하도록 사전학습된, 매개변수 규모가 매우 큰 언어 모델입니다. 대부분 Transformer Decoder 구조를 기반으로 하며, 사전학습 뒤 instruction tuning과 사람 피드백 기반 학습(RLHF 등)을 거쳐 질의응답, 요약, 코드 작성 같은 범용 작업을 수행합니다. 실제 활용에서는 모델 자체뿐 아니라 서빙 효율, 긴 컨텍스트 처리, 추론 시간 계산량 같은 요소가 성능과 비용을 함께 좌우합니다.
 
 LLM 관련 지식 베이스 노트입니다.
 

@@ -11,7 +11,8 @@ public: true
 notion_id: "245172a5-56d6-8094-b811-e8eef0335a2c"
 notion_url: "https://www.notion.so/AWS-AWSome-Day-245172a556d68094b811e8eef0335a2c"
 type: note
-updated: 2026-07-07
+updated: 2026-12-13
+aliases: ["wiki/notes/seminars/AWS-크레딧-사용-후기"]
 ---
 
 # AWS - AWSome Day 
@@ -57,7 +58,7 @@ AWSome Day 온라인 컨퍼런스
 - 데이터 센터 : 일반적으로 수천대의 서버 수용
 - 가용 영역(AZ) : 하나 이상의 데이터 센터 
 - 리전 : 각 리전은 두개 이상의 AZ로 구성
-  - 전 세계 26개 리전 보유
+  - 전 세계 26개 리전 보유 (2022년 당시 기준)
 ### #트랙 2 - AWS와 함께 혁신하기
 이기백 테크니컬 트레이너, AWS
 #### Amazon Elastic Compute Cloud(Amazon EC2)
@@ -190,6 +191,12 @@ AWS 계정의 사용자 활동 및 API 사용 추적
 		- AWS 크레딧 두 배로 받기(피드백 제공 시 25달러 크레딧 제공)
 		- AWS 인증 받기(Foundational 시험의 50% 할인 바우처)
 ```
+
+### 후기: AWS 크레딧
+이 행사에서는 5개 트랙을 모두 시청하고 피드백을 제공하면 AWS 크레딧을 받을 수 있었다(위 혜택 항목 참고). 아래는 당시 크레딧과 관련해 남겨 둔 캡처다.
+
+![[attachments/245172a556d681e2ac2ee85c62e18392.png]]
+![[attachments/245172a556d6814f9f3ae70897c0ab88.png]]
 
 ## 출처
 

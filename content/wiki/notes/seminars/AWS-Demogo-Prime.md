@@ -11,7 +11,8 @@ public: true
 notion_id: "245172a5-56d6-8061-9033-dd70e3aedfd4"
 notion_url: "https://www.notion.so/AWS-Demogo-Prime-245172a556d680619033dd70e3aedfd4"
 type: note
-updated: 2026-07-07
+updated: 2026-12-13
+aliases: ["wiki/notes/seminars/AWS-Event-Engine-사용기"]
 ---
 
 # AWS Demogo Prime 
@@ -140,6 +141,7 @@ Windows File 서버 예시
 오케스트레이션 예시
 ![[attachments/245172a556d681b6b5f3c5ca19af50ad.png]]
 ## 실습 진행
+실습 계정은 AWS Event Engine으로 받았다. (Event Engine은 현재 종료되어 AWS Workshop Studio로 대체되었다.)
 - 하위 페이지: 실습 진행
 ## Workshop Architecture
   ![[attachments/245172a556d681ef9a77e9bd4ae05220.png]]

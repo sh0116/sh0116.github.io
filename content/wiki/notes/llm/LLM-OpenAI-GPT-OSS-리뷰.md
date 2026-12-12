@@ -64,7 +64,7 @@ LLM 기술 흐름과 구현 포인트를 비교하기 위한 기술 노트입니
   - Blackwell (B200): NVIDIA의 FlashInfer MoE 커널이 Blackwell MXFP4 텐서 코어를 직접 활용
   - Hopper (H100/H200): OpenAI Triton 팀의 matmul_ogs 커널로, 스위즐링 최적화와 자동 휴리스틱 지원
 - 효율적 어텐션 디자인
-  - GQA(Generalized Query Attention) 구조: 쿼리 헤드 64, KV 헤드 8
+  - GQA(Grouped Query Attention) 구조: 쿼리 헤드 64, KV 헤드 8
   - 레이어별로 전체(full) 어텐션과 슬라이딩 윈도우(window size=128) 어텐션을 1:1 비율로 섞어 사용
   - 표준(128) 대비 절반 크기(64)의 헤드 차원을 쓰고, 각 쿼리 헤드에 학습된 “attention sink” 벡터를 추가
   - 이 모든을 위해 FlashInfer·FlashAttention 3·Triton 기반의 특수 GPU 커널을 통합
@@ -73,7 +73,7 @@ LLM 기술 흐름과 구현 포인트를 비교하기 위한 기술 노트입니
 - 내장된 툴 지원 (Agent Loop & Tool Server)
   - 웹 브라우징, Python 코드 인터프리터 같은 도구 호출을 모델이 스스로 결정하고 수행
   - vLLM은 OpenAI Responses API와 gpt-oss 툴킷을 연동해, 모델의 툴 콜을 파싱→실제 호출→결과 재전달 루프를 구현
-  - 또는 MCP(Multi-Context Protocol) 호환 외부 툴 서버를 연동해 모듈형으로 운영할 수도 있습니다.
+  - 또는 MCP(Model Context Protocol) 호환 외부 툴 서버를 연동해 모듈형으로 운영할 수도 있습니다.
 #### 🛡️ 안전성 및 평가
 - 내부적으로 악의적 사용 시나리오를 모방한 모델을 제작하고 테스트했으며, 피해 가능성이 “높은 수준(capability)”에 이르지 않았다고 밝힘 [OpenAI](https://openai.com/open-models/?utm_source=chatgpt.com)[WIRED](https://www.wired.com/story/openai-just-released-its-first-open-weight-models-since-gpt-2?utm_source=chatgpt.com)[Reuters](https://www.reuters.com/business/media-telecom/openai-releases-open-weight-reasoning-models-optimized-running-laptops-2025-08-05/?utm_source=chatgpt.com).
 - 독립 안전 감사 기관들에 의해 외부 리뷰를 받은 후 출시되었으며, OpenAI는 이 출시를 가장 엄격하게 테스트된 모델이라고 설명 [Financial Times](https://www.ft.com/content/4f7734a9-9f47-4f23-98f8-3083cd572663?utm_source=chatgpt.com)[WIRED](https://www.wired.com/story/openai-just-released-its-first-open-weight-models-since-gpt-2?utm_source=chatgpt.com)[The Verge](https://www.theverge.com/openai/718785/openai-gpt-oss-open-model-release?utm_source=chatgpt.com).
