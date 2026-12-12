@@ -37,7 +37,7 @@ LLM 기술 흐름과 구현 포인트를 비교하기 위한 기술 노트입니
 
 ## 정리 내용
 
-![[_attachments/notion/Test-Time-Compute-역스케일링(Inverse-Scaling)-요약과-실무-대응-가이드/24c172a556d680c1a2d2dea6d2de0edf.png]]
+![[attachments/24c172a556d680c1a2d2dea6d2de0edf.png]]
 ### 내용 요약 TL;DR
 > 최근 연구는 “추론-시점 연산(Test-Time Compute, TTC)”을 늘리면 항상 좋아진다는 가정을 반박한다. 특정 과제에선 추론 길이를 늘릴수록 정확도가 하락(inverse scaling)했다. arXivaryopg.github.io
   역효과는 방해 요소가 있는 단순 과제, 스퓨리어스 특성 회귀, 제약 추론, AI 리스크 등에서 관찰됐다. [arXiv](https://arxiv.org/abs/2507.14417?utm_source=chatgpt.com)

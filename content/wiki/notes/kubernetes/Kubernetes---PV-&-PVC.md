@@ -45,10 +45,10 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
   - PVC : 사용자가 PV에게 주는 요청(용량, 읽기/쓰기, 권한 등)
 - POD안에서 영구 볼륨을 사용도록 하는 방법은 다소 복잡
 - 결론 → PV를 ADMIN이 설정만 하면 사용자는 PVC를 통해서 클레임만 걸면 된
-![[_attachments/notion/Kubernetes---PV-&-PVC/245172a556d68149b74dfebecbb96139.png]]
-![[_attachments/notion/Kubernetes---PV-&-PVC/245172a556d681cab494dfbda50affcf.png]]
+*(그림 생략: 저작권)*
+*(그림 생략: 저작권)*
 ### PV와 PVC YAML파일로 구성
-![[_attachments/notion/Kubernetes---PV-&-PVC/245172a556d681c78cb3f635dc1fac39.png]]
+*(그림 생략: 저작권)*
 ## provisioning
 최근 K8S를 공부하며 프로비저닝이라는 단어를 자주 접하게 되었다.
 전공 수업을 들으면서 아님 프로젝트를 진행하면서 몇번 봤던 단어이지만 정확한 정의를 내릴 수 없었다. 그냥 문맥을 통해서 어느정도 뜻을 인지하는 정도로 넘어갔었는데
@@ -72,11 +72,11 @@ CS적 의미는 사용자의 요구에 맞게 서비스를 제공하는 것 으�
 ### 정적 프로비저닝
 K8S관리자가 수동으로 저장소를 생성하고 PV로 연결한다.
 개발자는 PVC를 PV로 바인딩하여 스토리지를 이용한
-![[_attachments/notion/Kubernetes---PV-&-PVC/245172a556d68188a798c240b4830b1a.png]]
+![[attachments/245172a556d68188a798c240b4830b1a.png]]
 ### 동적 프로비저닝
 정적 프로비저닝과 달리 미리 저장소를 생성하지 않고 Storage Class를 생성하여 쿠버네티스에 요청한다. k8s는 해당 클래스를 구성 및 생성한다.
 생성된 클래스에 PVC를 통해 바인딩한다
-![[_attachments/notion/Kubernetes---PV-&-PVC/245172a556d68162980edc23b575a9a2.png]]
+![[attachments/245172a556d68162980edc23b575a9a2.png]]
 - StorageClass를 사용하려면 클라우드와 같은 가상화 디스크가 필요하다.
   - [https://kubernetes.io/docs/concepts/storage/storage-classes/](https://kubernetes.io/docs/concepts/storage/storage-classes/)
 #### Storage Class AWS예제
@@ -95,7 +95,7 @@ mountOptions:
 volumeBindingMode: Immediate
 ```
 ### 동적 프로비저닝 동작 순서
-![[_attachments/notion/Kubernetes---PV-&-PVC/245172a556d6819b9c58eca4665b759f.png]]
+*(그림 생략: 저작권)*
 ## PV 리소스 반환의 옵션 3가지
 #### Retain(보존)
 Retain 반환 정책은 리소스를 수동으로 반환할 수 있게 한다. 퍼시스턴트볼륨클레임이 삭제되면 퍼시스턴트볼륨은 여전히 존재하며 볼륨은 "릴리스 된" 것으로 간주된다. 그러나 이전 요청자의 데이터가 여전히 볼륨에 남아 있기 때문에 다른 요청에 대해서는 아직 사용할 수 없다. 관리자는 다음 단계에 따라 볼륨을 수동으로 반환할 수 있다.

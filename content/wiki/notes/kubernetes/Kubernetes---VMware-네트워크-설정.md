@@ -40,15 +40,15 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 ### vmware 고정 IP설정
 Ubuntu, centOS 등 여러 OS와 버전마다 방법이 다르다.
 ### VMWARE 네트워크 NAT설정
-![[_attachments/notion/Kubernetes---VMware-네트워크-설정/245172a556d681b88545efc70d5bd5ae.png]]
+![[attachments/245172a556d681b88545efc70d5bd5ae.png]]
 
-![[_attachments/notion/Kubernetes---VMware-네트워크-설정/245172a556d68160ac17c1f4cbce1e27.png]]
-![[_attachments/notion/Kubernetes---VMware-네트워크-설정/245172a556d6811a8cb1cef0abc1a808.png]]
+![[attachments/245172a556d68160ac17c1f4cbce1e27.png]]
+![[attachments/245172a556d6811a8cb1cef0abc1a808.png]]
 ### 각 Node들 Setting
-![[_attachments/notion/Kubernetes---VMware-네트워크-설정/245172a556d68106aa9afb255bbeaae4.png]]
+![[attachments/245172a556d68106aa9afb255bbeaae4.png]]
 
 NAT설정한 VMnet을 연결
-![[_attachments/notion/Kubernetes---VMware-네트워크-설정/245172a556d681dfa420c7a3ae295f17.png]]
+![[attachments/245172a556d681dfa420c7a3ae295f17.png]]
 ### NetPlan 구성
 /etc/netplan 폴더에 있는 yaml을 고쳐준다.
 ```bash

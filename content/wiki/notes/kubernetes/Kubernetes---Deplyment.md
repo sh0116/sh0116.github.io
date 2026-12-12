@@ -40,7 +40,7 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 ### Deployment
 - Application을 다운 타입 없이 업데이트 가능하도록 도와주는 리소스!
 - ReplicaSet과 Replication Controller 상위에 배포되는 리소스
-![[_attachments/notion/Kubernetes---Deplyment/245172a556d681f9a84bfc3e4b9e075a.png]]
+*(그림 생략: 저작권)*
 #### 업데이트 전략
 - recreate 
   - Recreate의 경우 기존 파드를 모두 삭제한 다음 새로운 파드를 생성하는 방법입니다. ( 무중단 방식이 아닙니다. 다운타임 발생합니다. )
@@ -98,7 +98,7 @@ kubectl scale deploy deploy이름 --replicas=5
 ```yaml
 kubectl edit deploy deploy이름
 ```
-![[_attachments/notion/Kubernetes---Deplyment/245172a556d681a099bbda66921bca0a.png]]
+![[attachments/245172a556d681a099bbda66921bca0a.png]]
 ### 제목 없음
 
 ## 출처

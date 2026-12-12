@@ -77,20 +77,20 @@ kubectil edit deploy http-go-deployment # image에서 버전 변경
 업데이트 방식이 RollingUpdate이다
 - maxSurge : 최대로 생성할 수 있는 POD의 수를 정한다 (예를 들어 설정값이 30%이면 전체 POD에서 130%까지 만들 수 있다.) 
 - maxUnavailable : 사용할 수 없는 최대 POD수를 정한다 (예를 들어 설정값이 30%이면 전체 POD의 70% 이상으로 항상 유지한다.)
-  ![[_attachments/notion/Kubernete---Update,-Rollback/245172a556d6814393d6e1e0354b761b.png]]
+  ![[attachments/245172a556d6814393d6e1e0354b761b.png]]
 ```yaml
 kubectl get pod -o wide #명령어 실행 시 아래 화면을 볼 수 있다.
 # 노드를 하나씩 업데이하고 생성과 제거를 병행한다.
 ```
-![[_attachments/notion/Kubernete---Update,-Rollback/245172a556d68130988dd820d7f51189.png]]
+![[attachments/245172a556d68130988dd820d7f51189.png]]
 ## 업데이트 결과
 #### v1
-![[_attachments/notion/Kubernete---Update,-Rollback/245172a556d681d59b96fcf63a67a1d0.png]]
+![[attachments/245172a556d681d59b96fcf63a67a1d0.png]]
 
 #### v2
-![[_attachments/notion/Kubernete---Update,-Rollback/245172a556d6817998c2f5c35fc7b35e.png]]
+![[attachments/245172a556d6817998c2f5c35fc7b35e.png]]
 > [!note] replicaSet → 유지된다
-![[_attachments/notion/Kubernete---Update,-Rollback/245172a556d681038fddcffb11efe316.png]]
+![[attachments/245172a556d681038fddcffb11efe316.png]]
 ### RollBack하기
 ```yaml
 kubectl rollout undo deploy http-go-deployment #한단계전으로 undeo

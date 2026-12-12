@@ -35,7 +35,7 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 ## 정리 내용
 
 ### CKA자격증 강의 - Certified Kubernetes Administrator (CKA) with Practice Tests
-![[_attachments/notion/CKA-자격증---Certified-Kubernetes-Administrator-(CKA)-with-Practice-Tests-Udemy강의/245172a556d681748eebc2d82cceabf4.png]]
+*(그림 생략: 저작권)*
 
 ## 출처
 

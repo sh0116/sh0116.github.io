@@ -48,6 +48,17 @@ FM_RE = re.compile(r"\A---\n(.*?)\n---\n", re.S)
 IMG_RE = re.compile(r"!\[\[([^\]|#]+)(?:[|#][^\]]*)?\]\]|!\[[^\]]*\]\(([^)\s]+)")
 
 
+EMBED_RE = re.compile(r"!\[\[([^\]|#]+)((?:[|#][^\]]*)?)\]\]")
+
+
+def rewrite_embeds(text, names):
+    """Point vault attachment embeds at content/attachments/, where they are copied flat."""
+    def sub(m):
+        name = Path(m.group(1)).name
+        return f"![[attachments/{name}{m.group(2)}]]" if name in names else m.group(0)
+    return EMBED_RE.sub(sub, text)
+
+
 def frontmatter(text):
     m = FM_RE.match(text)
     return m.group(1) if m else ""
@@ -129,7 +140,7 @@ def main():
     for p, rel, text in selected:
         dest = CONTENT / "wiki" / rel
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(text)
+        dest.write_text(rewrite_embeds(text, attachments))
         new.add(str(dest.relative_to(CONTENT)))
     for name, src in attachments.items():
         dest = CONTENT / "attachments" / name

@@ -41,7 +41,7 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 - pod 가 항상 실행되도록 유지하는 쿠버네티스 리소스
 - 노드가 클러스터에서 사라지는 경우 해당 pod를 감지하고 대체 pod생성
 - 실행 중인 pod의 목록을 지속적으로 모니터링으로 하고 ‘유형’ 의 실제 pod수가 원하는 수와 항상 일치하는지 확인
-![[_attachments/notion/Kubernetes---Replication-Controller/245172a556d681d79f96f3c6f432d774.png]]
+*(그림 생략: 저작권)*
 > [!note] 장애 발생 후 5분간 지연시간을 주고 대체 노드를 생성
 만약 장애가 아닌 경우, 리소스 낭비를 방지하기 위해 지연 시간을 줌
 ### replication controller 세가지 요소
@@ -95,7 +95,7 @@ kubectl delete rc rc이름 --cascade=false # 실행된 pod는 유지 rc는 삭�
 ### replication controller node 장애 
 - 여러 노드에 분산 배치된 pod가 있을 때 만약 한 노드에서 장애가 발생하면 
   다른 노드에 분산 배치한다. (기존 노드는 terminating종료 한다. 하지만 장애 노드이기 때문에 정상 종료는 안되고 명령 대기 상태로 남는다)
-![[_attachments/notion/Kubernetes---Replication-Controller/245172a556d681c0ab75e67d9a8e5df2.png]]
+![[attachments/245172a556d681c0ab75e67d9a8e5df2.png]]
 
 ## 출처
 

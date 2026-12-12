@@ -41,17 +41,17 @@ AWS 세미나 리뷰
 데이터 수집부터 분석까지, 데이터 파이프라인 구축 함께 시작해요! - 
 10월12일(수) 1:00 PM – 5:00 PM
 
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681898288f6a37df0829f.png]]
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681b883b6d74719a0af81.png]]
+![[attachments/245172a556d681898288f6a37df0829f.png]]
+![[attachments/245172a556d681b883b6d74719a0af81.png]]
 ### Demo Content
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d6814781f9c7a8a46c15f4.png]]
+![[attachments/245172a556d6814781f9c7a8a46c15f4.png]]
 상품
-  ![[_attachments/notion/AWS-Demogo-Prime/245172a556d681d49d43f8163b57044f.png]]
+  ![[attachments/245172a556d681d49d43f8163b57044f.png]]
 ### 데이터 수집부터 분석까지, 데이터 파이프 라인 구축 함께 해요!
 Amazon Web Service, Solutions Architect 성재우
 - 목표 : 우리가 가지고있는 데이터를 AWS에서 분석하려면 어떻게 파이프라인을 구성해야 하는지
 #### 데이터 수집, 분석, 파이프라인
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681b8b90ff305e3d1f9e8.png]]
+![[attachments/245172a556d681b8b90ff305e3d1f9e8.png]]
 #### 과거에 했던 일들, 어려웠던 점들
 데이터 분석 플랫폼 발전 과정
 - 1990’s 
@@ -70,43 +70,43 @@ Amazon Web Service, Solutions Architect 성재우
 - 다양한 애플리케이션에서 데이터를 사용
 데이터 Silo 문제
 - 모든 데이터 소스를 한번에 볼 수 있는 단일 뷰가 없는 상황ㅁ
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d68175a425cf3205b73f01.png]]
+![[attachments/245172a556d68175a425cf3205b73f01.png]]
 #### AWS Modern Data Analytics & Pipeline
 Data Trends  그리고 AWS
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681f6a65ff1e93d3b40d2.png]]
+![[attachments/245172a556d681f6a65ff1e93d3b40d2.png]]
 AWS Analytics
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d68180a350e451d03eba2f.png]]
+![[attachments/245172a556d68180a350e451d03eba2f.png]]
 - 직접 서버를 설치해서 운영하지 않아도 되는 완전 관리형 분석 서비스
   - 변경 요청
   - 모니터링
   - 패치관리
   - 보안
   - 백업 서비스
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d68101a91fed4075015d2d.png]]
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681a5bc09ed8ef26d7785.png]]
+![[attachments/245172a556d68101a91fed4075015d2d.png]]
+![[attachments/245172a556d681a5bc09ed8ef26d7785.png]]
 ### AWS 데이터 수집 제공 서비스
 - Kinesis
 - DataSync
 - DB Migration Service
 #### DB Migration Service
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d68119b9f8ffb3e3612cd5.png]]
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681a48d14f53abd315cb3.png]]
+![[attachments/245172a556d68119b9f8ffb3e3612cd5.png]]
+![[attachments/245172a556d681a48d14f53abd315cb3.png]]
 #### DataSync 온라인 데이터 전송 및 마이그레이션
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681788aa9e797bc8ddc73.png]]
+![[attachments/245172a556d681788aa9e797bc8ddc73.png]]
 #### Kinesis 실시간 데이터 수집, 프로세싱 분석
 사례
   - 이상 및 사기 탐지
   - 실시간 고객 경험 조정
   - 실시간 개인화 (추천 시스템) 
   - 의료 및 응급 서비스 지원
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681c28809fdfcd75ed1a3.png]]
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d6819f89e1ebcd1722b163.png]]
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681c08827f5c4b2657c11.png]]
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681e68a12eb3c6f7b86db.png]]
+![[attachments/245172a556d681c28809fdfcd75ed1a3.png]]
+![[attachments/245172a556d6819f89e1ebcd1722b163.png]]
+![[attachments/245172a556d681c08827f5c4b2657c11.png]]
+![[attachments/245172a556d681e68a12eb3c6f7b86db.png]]
 ### AWS 데이터 저장
 #### S3 Amazon Simple Storage Service
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d6817fb03dc1cfdf1289a0.png]]
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d68119b10bc16c4edecb22.png]]
+![[attachments/245172a556d6817fb03dc1cfdf1289a0.png]]
+![[attachments/245172a556d68119b10bc16c4edecb22.png]]
 ### AWS 데이터 처리
 - AWS Glue 데이터 카탈로그
   - 데이터 Schema확인을 데이터를 읽는 시점에 하는 것 Schema On Read
@@ -114,35 +114,35 @@ AWS Analytics
   - 반대 Schema On Write
 #### AWS Glue 데이터 카탈로그
 - 간편하고 확장 가능한 서버리스 ETL 서비스
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d6814abc69c799d49da5ca.png]]
+![[attachments/245172a556d6814abc69c799d49da5ca.png]]
 #### Amazon Athena 표준 SQL을 통한 s3데이터 분석
 - 서버 리스 환경
 - s3에서 직접 쿼리 실행
 ### AWS 데이터 활용
 #### Amazon QuickSight 인사이트 도출을 위한 클라우드 기반 시각화 도구
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d6815bba99c91a84b4cb3e.png]]
+![[attachments/245172a556d6815bba99c91a84b4cb3e.png]]
 ### AWS 데이터 파이프라인
 #### Amazon MWAA - Managed Workflow of Apache Airflow
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d6812a86cffb5946a2c63b.png]]
+![[attachments/245172a556d6812a86cffb5946a2c63b.png]]
 ## 큰 그림
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681f1bd0afabb595fa7d7.png]]
+![[attachments/245172a556d681f1bd0afabb595fa7d7.png]]
 ## Demogo Prime Lab 아키텍쳐
 MySQL 예시
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681a3a639cedfff3bd923.png]]
+![[attachments/245172a556d681a3a639cedfff3bd923.png]]
 몽고 디비 예시
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681ac922ddb3633c4d9eb.png]]
+![[attachments/245172a556d681ac922ddb3633c4d9eb.png]]
 Windows File 서버 예시
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681c59939de3c8a5a1938.png]]
+![[attachments/245172a556d681c59939de3c8a5a1938.png]]
 스트리밍 이벤트 예시
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d6816fbf40e5a529c54b99.png]]
+![[attachments/245172a556d6816fbf40e5a529c54b99.png]]
 외부 데이터 Naver API 에시
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681fb8aacfdcc16bdeb38.png]]
+![[attachments/245172a556d681fb8aacfdcc16bdeb38.png]]
 오케스트레이션 예시
-![[_attachments/notion/AWS-Demogo-Prime/245172a556d681b6b5f3c5ca19af50ad.png]]
+![[attachments/245172a556d681b6b5f3c5ca19af50ad.png]]
 ## 실습 진행
 - 하위 페이지: 실습 진행
 ## Workshop Architecture
-  ![[_attachments/notion/AWS-Demogo-Prime/245172a556d681ef9a77e9bd4ae05220.png]]
+  ![[attachments/245172a556d681ef9a77e9bd4ae05220.png]]
 ### [AWS Database Migration Service란?](https://catalog.us-east-1.prod.workshops.aws/workshops/7f59c02a-e96d-414f-b513-f0da08844108/ko-KR/module3#aws-database-migration-service)
   AWS Database Migration Service는 데이터베이스를 AWS로 빠르고 안전하게 마이그레이션할 수 있도록 지원합니다. 마이그레이션하는 동안 소스 데이터베이스가 변함없이 운영되어 해당 데이터베이스를 사용하는 애플리케이션의 가동 중지 시간을 최소화할 수 있습니다. AWS Database Migration Service를 통해 짧은 대기 시간으로 지원되는 모든 소스에서 지원되는 모든 대상으로 데이터를 지속적으로 복제할 수 있습니다. 예를 들어 여러 소스에서 Amazon Simple Storage Service(Amazon S3)로 복제하여 뛰어난 가용성 및 확장성을 갖춘 데이터 레이크 솔루션을 구축할 수 있습니다.
 ### [실습 단계 소개](https://catalog.us-east-1.prod.workshops.aws/workshops/7f59c02a-e96d-414f-b513-f0da08844108/ko-KR/module3#)

@@ -52,7 +52,7 @@ AWSome Day 온라인 컨퍼런스
 - 데이터 센터 운영 및 유지관리 비용 투자 불필요
 - 짧은 시간에 전 세계 배포
 #### AWS 핵심 인프라 및 서비스
-![[_attachments/notion/AWS---AWSome-Day/245172a556d681cfb979d4410d38e009.png]]
+![[attachments/245172a556d681cfb979d4410d38e009.png]]
 #### AWS글로벌 인프라 
 - 데이터 센터 : 일반적으로 수천대의 서버 수용
 - 가용 영역(AZ) : 하나 이상의 데이터 센터 
@@ -142,7 +142,7 @@ X1, z1d
   - 스냅샷 가능, 암호화 가능
 #### Database
 목적별 데이터베이스
-![[_attachments/notion/AWS---AWSome-Day/245172a556d681919f51daeeaf593560.png]]
+![[attachments/245172a556d681919f51daeeaf593560.png]]
 EC2 DB vs aws Database 서비스
 - ec2 
   - 운영 체제 액세스
@@ -158,7 +158,7 @@ AWS 클라우드의 프라이빗 네트워크 공간
 서브넷을 사용하여 VPC분리
 - 서브넷은 리소스 그룹을 격리할 수 있는 VPC IP주소 범위의 세그먼트 또는 파티션 입니다. → 서브넷은 인터넷 접근성을 정의합니다.
 #### 인프라 구조 
-![[_attachments/notion/AWS---AWSome-Day/245172a556d681d9b358f473ca63ab6a.png]]
+![[attachments/245172a556d681d9b358f473ca63ab6a.png]]
 #### Elastic Load Balancing(ELB)
 수신되는 애플리케이션 트래픽을 여러 Amazon EC2 인스턴스, 컨테이너, IP 주소에 분산하는 관리형 로드 밸런싱 서비스
 #### Amazon Route 53

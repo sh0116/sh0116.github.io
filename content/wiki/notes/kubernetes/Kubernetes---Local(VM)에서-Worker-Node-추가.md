@@ -37,13 +37,13 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 #### Master Node와 기존에 이미 Worker Node가 있는 경우입니다
 VMWare Pro환경
 1. 기존 WorkNode의 스냅샵을 복사해서 열어준다
-![[_attachments/notion/Kubernetes---Local(VM)에서-Worker-Node-추가/245172a556d681a69129daf4668b3021.png]]
+![[attachments/245172a556d681a69129daf4668b3021.png]]
 1. Workstation에서 스냅샷을 열어준다
-![[_attachments/notion/Kubernetes---Local(VM)에서-Worker-Node-추가/245172a556d68171a83bc28a243243c1.png]]
+![[attachments/245172a556d68171a83bc28a243243c1.png]]
 1. 기존 Node들을 종료하고 새로운 Node를 실행한다.
 1. 네트워크 설정이 있었다면 바꿔준다.
   1. 고정 IP를 할당해서 바꿔줘야했다.
-  ![[_attachments/notion/Kubernetes---Local(VM)에서-Worker-Node-추가/245172a556d681f6a430f6fd5b4f3d4c.png]]
+  ![[attachments/245172a556d681f6a430f6fd5b4f3d4c.png]]
 1. kubeadm 초기화
 ```yaml
 kubeadm reset

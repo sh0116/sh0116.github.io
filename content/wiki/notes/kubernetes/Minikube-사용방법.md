@@ -61,8 +61,8 @@ kubectl get pods
 minikube ssh
 ```
 ## 아키텍처
-![[_attachments/notion/Minikube-사용방법/245172a556d6816da5dbd06d64952f2c.png]]
-![[_attachments/notion/Minikube-사용방법/245172a556d681468535ef1d8619c694.png]]
+![[attachments/245172a556d6816da5dbd06d64952f2c.png]]
+![[attachments/245172a556d681468535ef1d8619c694.png]]
 ### 출처
 - https://blog.naver.com/isc0304/221879359568
 

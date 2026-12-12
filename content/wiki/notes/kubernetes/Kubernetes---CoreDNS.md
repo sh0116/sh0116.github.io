@@ -40,11 +40,11 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 ### DNS 도메인 네임 서비스
 - 서비스를 생성하면 대응되는 DNS 엔트리가 생성됨 
 - 엔트리는 <서비스 이름>.<네임스페이스 이름>.svc.cluster.local 의 형식을 가짐
-![[_attachments/notion/Kubernetes---CoreDNS/245172a556d6817d89a1efc2ab107560.png]]
+*(그림 생략: 저작권)*
 ## CoreDNS
 - 내부에서 DNS서버 역할을 하는 POD가 조냊
 - 각 미들웨어를 통해 로깅, 캐싱, 등의 기능을 가짐
-![[_attachments/notion/Kubernetes---CoreDNS/245172a556d68194a402cf12318dc2fa.png]]
+*(그림 생략: 저작권)*
 - DNS 에는 configmap저장소를 사용해 설정 파일을 컨트롤함
 - CoreFile을 통해 현재 클러스터의 NS를 지정
 ```yaml
@@ -131,7 +131,7 @@ spec:
     name: busybox
 ```
 ### 연습문제
-![[_attachments/notion/Kubernetes---CoreDNS/245172a556d68105aec2cf1be2c4fbed.png]]
+*(그림 생략: 저작권)*
 ```yaml
 apiVersion: v1
 kind: Namespace

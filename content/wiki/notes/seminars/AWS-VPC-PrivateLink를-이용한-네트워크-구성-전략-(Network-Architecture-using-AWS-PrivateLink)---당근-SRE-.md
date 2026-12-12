@@ -46,7 +46,7 @@ GITHUB : posquit0
 - AWS VPC에서 인터넷을 통하지 않고 S3, ECR, KMS등의 서비스를 호출할 수 없을까?
 - 사무실 네트워크와 AWS VPC를 안전하게 연결하려면?
 - 대외 기관과의 시스템 연계는?
-![[_attachments/notion/AWS-VPC-PrivateLink를-이용한-네트워크-구성-전략-(Network-Architecture-using-AWS-PrivateLink)---당근-SRE-/245172a556d681b29d75c1647dadc0cf.png]]
+![[attachments/245172a556d681b29d75c1647dadc0cf.png]]
 (저작권은 박병진님에게 있습니다.)
 ### AWS PrivateLink
 AWS VPC와 대상 서비스 간 안전한 연결을 위한 기술
@@ -54,7 +54,7 @@ AWS VPC와 대상 서비스 간 안전한 연결을 위한 기술
 - AWS 서비스 (S3, EC2, ECR …)
 - 다른 AWS 계정 상에서 제공되는 서비스 VPC 엔드포인트 서비스
 - AWS 마켓플레이스 상의 파트너 서비스
-![[_attachments/notion/AWS-VPC-PrivateLink를-이용한-네트워크-구성-전략-(Network-Architecture-using-AWS-PrivateLink)---당근-SRE-/245172a556d68171bf94ecf26d93893d.png]]
+![[attachments/245172a556d68171bf94ecf26d93893d.png]]
 #### 게이트 웨이 엔드 포인트 (Gateway Endpoint)
 라우팅 규칙을 통한 AWS 서비스에 사설 접근
 - Managed Prefix List를 사용하여 라우팅 규칙 관리

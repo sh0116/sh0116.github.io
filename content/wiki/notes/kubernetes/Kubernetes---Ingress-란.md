@@ -39,7 +39,7 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 
 ## Ingress 
 인그레스는 클러스터 외부에서 클러스터 내부 서비스로 HTTP와 HTTPS 경로를 노출한다. 트래픽 라우팅은 인그레스 리소스에 정의된 규칙에 의해 컨트롤된다.
-![[_attachments/notion/Kubernetes---Ingress-란/245172a556d681ffb75cdcce79081e67.png]]
+*(그림 생략: 저작권)*
 ### Ingress-nginx 
 프라이빗 환경에서 인그레스를 사용할 수 있도록 Nginx설치
 쿠버네티스에 pod형식으로 띄워서 설정

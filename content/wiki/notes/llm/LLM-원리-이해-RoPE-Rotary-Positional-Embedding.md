@@ -50,15 +50,15 @@ RoPE는 이러한 위치 정보를 회전(rotation)이라는 방식으로 삽입
 - 새로운 문장을 길게 연결하거나 테스트 시퀀스가 학습 시퀀스보다 길 경우, embedding이 제대로 작동하지 않아 퍼플렉시티가 급등하기도 합니다. 
 ### 2. RoPE의 핵심 아이디어 및 메커니즘
 RoPE는 쿼리(Q)와 키(K)의 임베딩에 회전 행렬(rotation matrix) 을 적용해서 순서 정보를 포함시킵니다:
-![[_attachments/notion/LLM-원리-이해-RoPE-Rotary-Positional-Embedding/23f172a556d6807695a3eb4ec912105a.png]]
+*(그림 생략: 저작권)*
 RoPE는 백터의 회전을 통해 위치를 표현합니다, 백터의 회전은 복소수( Complex Number) 를 먼저 이해 해야하는데요.
 복소수를 A+Bi 형태로 표현하여 2차원 평면에 복소평면을 그리면 위 그림과 같습니다.
 실수축과 허수축으로 구성되어있는 형식입니다.
 여기서 Euler 공식을 통해 회전시킬 수 있습니다.
-![[_attachments/notion/LLM-원리-이해-RoPE-Rotary-Positional-Embedding/23f172a556d680baad27d59d264fce22.png]]
+![[attachments/23f172a556d680baad27d59d264fce22.png]]
 복소수에 eⁱᶿ를 곱하면 각도 θ만큼 회전을 한다는 공식입니다.
 예를 들어 A+Bi라는 벡터를 eⁱᶿ로 곱하면, 벡터의 크기는 유지하고 각도만 θ만큼 회전하여 새로운 벡터를 얻을 수 있다는 것 입니다.
-![[_attachments/notion/LLM-원리-이해-RoPE-Rotary-Positional-Embedding/23f172a556d680fd8aa5c93f5bb824c5.png]]
+![[attachments/23f172a556d680fd8aa5c93f5bb824c5.png]]
 ### 3. RoPE의 주요 장점
 #### ✅ 1) 길이 확장성 (Context Extrapolation)
 학습 시보다 긴 시퀀스에도 embedding 벡터 재생성이 가능하여, 문맥 길이 초과 문제를 회피할 수 있습니다 
@@ -72,11 +72,11 @@ RoPE는 기존 relative embedding보다 구현이 단순하고, linear self-atte
 기존 Transfomer의 방식은 SelfAttention과정에서 Pt(포지션 임베딩)을 적용하는 방식입니다.
 RoPE의 아이디어는 임베딩은 그대로 두고, Query(Q) / Key(K) 계산 과정에서 Rotation Matrix를 반영하자는 아이디어 입니다.
 같은 단어가 여러번 등장해도 상대적인 위치를 잘 반영하여 의미를 파악할 수 있는 장점이 있습니다.
-![[_attachments/notion/LLM-원리-이해-RoPE-Rotary-Positional-Embedding/23f172a556d6808f93bce67d5566b4b6.png]]
+![[attachments/23f172a556d6808f93bce67d5566b4b6.png]]
 예를 들어 “애플 애플 애플 애플” 이라는 문장이 있을 때
 기존 Transfomer 모델의 경우 Q/K 값이 같습니다, 상대 위치 정보를 파악할 수 없지만
 RoPE 방식을 쓴다면 각 토큰의 위치별로 Rotation 값이 다르기 때문에 상대적인 각도(위치)가 반영됩니다.
-![[_attachments/notion/LLM-원리-이해-RoPE-Rotary-Positional-Embedding/23f172a556d6800db569fcce20f76b00.png]]
+![[attachments/23f172a556d6800db569fcce20f76b00.png]]
 ### 참고
 - [https://medium.com/@hugmanskj/mastering-llama-rotary-positional-embedding-rope-이해하기-9b1963a22852](https://medium.com/@hugmanskj/mastering-llama-rotary-positional-embedding-rope-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-9b1963a22852)
 - [https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)?utm_source=chatgpt.com](https://en.wikipedia.org/wiki/Transformer_%28deep_learning_architecture%29?utm_source=chatgpt.com)

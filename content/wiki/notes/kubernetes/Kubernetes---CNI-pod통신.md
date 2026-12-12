@@ -39,7 +39,7 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 - pod끼리 통신을 하여면 CNI플러그인이 필요함
 - ACI, AOS, AWS VPN CNI, CNI-Genie, GCE, Weave Net, Calico 등
 #### Weave Net 사용
-![[_attachments/notion/Kubernetes---CNI-pod통신/245172a556d6817d8553c2b289ced6cb.png]]
+![[attachments/245172a556d6817d8553c2b289ced6cb.png]]
 
 ## 출처
 

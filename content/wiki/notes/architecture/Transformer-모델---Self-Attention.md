@@ -47,16 +47,16 @@ LLM 기술 흐름과 구현 포인트를 비교하기 위한 기술 노트입니
 입력  seq 를 하나의 백터로 압축하고 디코더는 이 백터를 기반으로 출력 seq 를 만들었습니다. 
 이 과정에서 입력 seq의 정보가 손실되는 점이 문제였습니다.
 RNN 구조를 사용하면 먼 단어일 수록 흐려진다는 단점들이 있었습니다. 
-![[_attachments/notion/Transformer-모델---Self-Attention/245172a556d6815db5ccef3b450cfaf5.png]]
+![[attachments/245172a556d6815db5ccef3b450cfaf5.png]]
 
-![[_attachments/notion/Transformer-모델---Self-Attention/245172a556d6816e8d4dee38e2d21153.png]]
+![[attachments/245172a556d6816e8d4dee38e2d21153.png]]
 또한 병렬 처리가 안된다..
 RNN모델은 이전Tn-1에 결과값을 현재Tn 연산에 사용하는 점 때문이다. 
 따라서 n의 차이가 크면 흐려지고, 이전 결과값을 재귀적으로 받기 때문에 병렬 연산이 불가능하다.
-![[_attachments/notion/Transformer-모델---Self-Attention/245172a556d68170a43dc529bfe71d56.png]]
+*(그림 생략: 저작권)*
 #### TOBE
 이런 구조를 바꾼게 바로 2017년 NIPS에서 '[Attention Is All You Need](https://namu.wiki/w/Attention%20Is%20All%20You%20Need)’ 라는 논문이다. 
-![[_attachments/notion/Transformer-모델---Self-Attention/245172a556d681b4a443c07367a584f2.png]]
+![[attachments/245172a556d681b4a443c07367a584f2.png]]
 ### 참조
 [https://namu.wiki/w/트랜스포머(인공신경망)](https://namu.wiki/w/%ED%8A%B8%EB%9E%9C%EC%8A%A4%ED%8F%AC%EB%A8%B8(%EC%9D%B8%EA%B3%B5%EC%8B%A0%EA%B2%BD%EB%A7%9D))
 [https://chonchony.tistory.com/entry/순환신경망-RNN의-문제점-기울기-소실-기울기-폭주-Gradient-Vanishing-Exploding](https://chonchony.tistory.com/entry/%EC%88%9C%ED%99%98%EC%8B%A0%EA%B2%BD%EB%A7%9D-RNN%EC%9D%98-%EB%AC%B8%EC%A0%9C%EC%A0%90-%EA%B8%B0%EC%9A%B8%EA%B8%B0-%EC%86%8C%EC%8B%A4-%EA%B8%B0%EC%9A%B8%EA%B8%B0-%ED%8F%AD%EC%A3%BC-Gradient-Vanishing-Exploding)

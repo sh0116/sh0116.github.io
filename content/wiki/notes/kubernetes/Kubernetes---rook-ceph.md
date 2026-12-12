@@ -43,7 +43,7 @@ ceph은 파일 스토리지를 가상화시키는 클러스터를 구성할 수 
 직접 설치하는 방법도 있지만 rook패키지를 활용하면 쿠버네티스에서 보다 편히하게 ceph을 설치하고 관리할 수 있다.
 ### Rook-ceph Architecture
 아래 회색의 Application이 Ceph Application이고 Rook을 통해서 pod화 하고 연결하는 과정
-![[_attachments/notion/Kubernetes---rook-ceph/245172a556d681a9b995eeb8fc96af8e.png]]
+*(그림 생략: 저작권)*
 ### 로컬 실습
 #### 요구 사항 
 - Worker노드 3대 필요

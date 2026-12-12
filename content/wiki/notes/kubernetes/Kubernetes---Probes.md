@@ -49,7 +49,7 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
   - 애플리케이션의 시작 시기 확인하여 가용성을 높이는 기능
   - Liveness와 Readiness의 기능을 비활성화
 ### 쿠버네티스 공식 문서 정리
-  ![[_attachments/notion/Kubernetes---Probes/245172a556d681d1aab4c19f448c977c.png]]
+  ![[attachments/245172a556d681d1aab4c19f448c977c.png]]
 ### Liveness Command 설정
 > [!note] 로컬 파일을 통해 Pod가 살아있는지 점검 하는 Probe
 ```yaml

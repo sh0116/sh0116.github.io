@@ -85,9 +85,9 @@ aws s3 cp s3://ee-assets-prod-us-east-1/modules/bd7b369f613f452dacbcea2a5d058d5b
   This file makes the mapping between IAM role and k8S RBAC rights.
   We can edit it using [eksctl](https://github.com/weaveworks/eksctl) :
 ## 결과
-  ![[_attachments/notion/EKS-핸즈온/245172a556d68182bbffe1d0dc05d0a0.png]]
+  ![[attachments/245172a556d68182bbffe1d0dc05d0a0.png]]
 ## 삭제
-  ![[_attachments/notion/EKS-핸즈온/245172a556d681e5a7a4c9c1187a7907.png]]
+  ![[attachments/245172a556d681e5a7a4c9c1187a7907.png]]
 - 하위 페이지: 실습2
 ### GitOps
   인프라가 코드(IaC)로 정의되고 Git 리포짙토리에서 버전이 관리되며
@@ -116,7 +116,7 @@ helm rollback
 ...
 
   ```
-  ![[_attachments/notion/EKS-핸즈온/245172a556d681949620f3c9eecb43ff.png]]
+  ![[attachments/245172a556d681949620f3c9eecb43ff.png]]
 - 하위 페이지: 실습 3
 ## EKS 네트워크
   EKS 클러스터 EndPoint는 퍼블릭, 퍼블릭/프라이빗, 프라이빗 3가지 종류가 있다.

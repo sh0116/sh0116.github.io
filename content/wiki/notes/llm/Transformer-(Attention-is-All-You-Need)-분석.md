@@ -43,9 +43,9 @@ LLM 기술 흐름과 구현 포인트를 비교하기 위한 기술 노트입니
 Encoder 는 문장(Sentence)을 받아 Vector(Context)로 반환하고
 Decoder는 Vector(Context)를 받아 문장(Senetence)로 반환한다.
 
-![[_attachments/notion/Transformer-(Attention-is-All-You-Need)-분석/245172a556d681199201d510923e675d.png]]
+![[attachments/245172a556d681199201d510923e675d.png]]
 #### Encoder 방식
-![[_attachments/notion/Transformer-(Attention-is-All-You-Need)-분석/245172a556d6814b92a1cb956cb8c669.png]]
+![[attachments/245172a556d6814b92a1cb956cb8c669.png]]
 Encoder 는 N개의 Encoder Block 으로 구성되어 있다.  (논문에서는 N = 6으로 사용했다. )
 Encoder Block의 Input/output 형태는 동일하다. 어떤 Matrix 를 Input으로 받는다고 했을 때, output 역시 해당 Matrix와 같은 형태(Shape)를 갖고있다. → Shape이 바뀌지 않는다 (멱등하다.)
 각 Encoder 모델은 연결되어 있다. N-1 EB 와 N EB가 연결되어 있다. 각 Input / Output Matrix Shape도 같기 때문에 전체 Encoder의 Shape은 항상 일정하다 (멱등하다.)
@@ -56,9 +56,9 @@ Encoder Block은 Input으로 들어오는 문장을 Vector화 하여 Context로 
 
 일단 이 정도로만 하고 넘어가면 될 것 같다. 
 ### Encoder Block
-![[_attachments/notion/Transformer-(Attention-is-All-You-Need)-분석/245172a556d681a09f14e22739ee84bc.png]]
+![[attachments/245172a556d681a09f14e22739ee84bc.png]]
 Encoder Block은 크게 Multi-Head Attention Layer, Position-wise Feed-Forward Layer로 구성된다.
-![[_attachments/notion/Transformer-(Attention-is-All-You-Need)-분석/245172a556d681a89c68ef0fb74bb57f.png]]
+![[attachments/245172a556d681a89c68ef0fb74bb57f.png]]
 Multi-Head Attention은 Attention을 여러 개 수행하는 layer이다. 
 Multi-Head Attention을 이해하기 위해서는 Scaled Dot-Product Attention에 대해 먼저 알아야만 한다. Attention이라는 것은 넓은 범위의 전체 data에서 특정한 부분에 집중한다는 의미이다. 
 Scaled Dot-Product Attention 자체를 줄여서 Attention 이라고 한다.
@@ -76,17 +76,17 @@ Attention 계산에는 Query, Key, Value라는 3가지 vector가 사용된다. �
 1. Key: 관계의 연관도를 찾기 위해 Query와 비교하는데 사용되는 벡터 (타겟)
 1. Value: 특정 Key에 해당하는 입력 시퀸스의 가중치를 구하는데 사용되는 벡터 (벨류)
 #### Scaled Dot-Product Attention 상세
-![[_attachments/notion/Transformer-(Attention-is-All-You-Need)-분석/245172a556d681b5ab1cf1788b329dfc.png]]
+![[attachments/245172a556d681b5ab1cf1788b329dfc.png]]
 1. Input에는 Position Encoding + Embeding된 데이터가 들어온다.
 1. Linear에서는 1번 Input Matrix에 대해 차원 축소와 출력 Matrix의 모양과 맞춰주는 역할을 한다. 
 1. MatMUL에서는 Query와 Key 행렬의 내적을 통해 Attention Score Matrix 를 만든다. 
   1. Attention Score Matrix 의 의미는 Key와 Query간의 유사도를 행렬로 나타내는 것이다.
 1. 이후에 Scale과 SoftMax를 통해서 각 유사도의 값의 합(항목별)이 1이 되도록 SoftMax해준다.
-![[_attachments/notion/Transformer-(Attention-is-All-You-Need)-분석/245172a556d681bd8c44cfa2f0176215.png]]
-![[_attachments/notion/Transformer-(Attention-is-All-You-Need)-분석/245172a556d6819cae03d8c348f15841.png]]
+![[attachments/245172a556d681bd8c44cfa2f0176215.png]]
+![[attachments/245172a556d6819cae03d8c348f15841.png]]
 마지막에 Value Matrix와 내적한다. 
 조금 주요 부분을 리즈너블하게 설명을 하자면
-![[_attachments/notion/Transformer-(Attention-is-All-You-Need)-분석/245172a556d681c88c80f0db574e4455.png]]
+![[attachments/245172a556d681c88c80f0db574e4455.png]]
 1. Matmul에서 Query와 Key 간의 유사도를 계산한다, 각 단어(토큰) 간의 유사도를 계산해서 관련 있는 부분은 더 많은 정보를, 유사도가 적은 단어(토큰)은 적은 정보를 가져간다. 
   1. 각 토큰이 전체 토큰에서 어떤 역할을 하고 어떤 토큰과 연관이 강한지 표현
 1. 마지막에 Value를 내적하여 Attention Score Matrix를 적용한다.

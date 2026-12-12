@@ -121,7 +121,7 @@ kubectl get pod pod이름 -o yaml
 ```bash
 kubectl annotate pod 파드이름 test123=test123
 ```
-![[_attachments/notion/Kubernetes---POD-YAML작성/245172a556d681c2b189f864398b6298.png]]
+*(그림 생략: 저작권)*
 
 ## 출처
 

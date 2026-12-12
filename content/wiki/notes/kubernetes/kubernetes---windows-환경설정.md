@@ -41,13 +41,13 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 VMware를 사용하여 구축
 ### Master Node와 Worker Node 구축
 vmware에 동일한 os 3개를 만든다.
-![[_attachments/notion/kubernetes---windows-환경설정/245172a556d681beaa9dc0b840c04165.png]]
+![[attachments/245172a556d681beaa9dc0b840c04165.png]]
 ### 네트워크 설정
 아래 링크처럼 네트워크 설정을 진행하면 된다.
 [Untitled](https://www.notion.so/b38afbf42c2a4c35a4b2706089788550) 
 나의 경우는 vmware로 켜놓고 로컬 터미널(파워쉘)에서 ssh로 접속해서 사용중입니당 
 (windows11의 경우 터미널 구성이 잘되어있어서 vmware보다 편함)
-![[_attachments/notion/kubernetes---windows-환경설정/245172a556d6816bb0c1d3524bcd0bb9.png]]
+![[attachments/245172a556d6816bb0c1d3524bcd0bb9.png]]
 ### 각 OS Hostname설정
 아래의 경우 master노드 mater0라는 호스트네임 설정 방법
 각 워커노드도 똑같이 설
@@ -56,7 +56,7 @@ sudo hostnamectl set-hostname master0
 sudo vim /etc/hosts
 	# 기존 호스트 이름에서 바꾼 호스트 이름으로 적용 후 저장
 ```
-![[_attachments/notion/kubernetes---windows-환경설정/245172a556d681c6a49dfeaf6288c522.png]]
+![[attachments/245172a556d681c6a49dfeaf6288c522.png]]
 
 ## 출처
 

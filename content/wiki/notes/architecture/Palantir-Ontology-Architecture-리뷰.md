@@ -49,8 +49,8 @@ updated: 2026-07-07
 - 조직 내 여러 팀/도메인이 객체 타입을 정의하고 공유속성/shared properties, 인터페이스/interfaces 등을 활용해 일관된 데이터 모델을 유지할 수 있도록 설계되어 있습니다.
 - 권한(Role) 및 함수(Function) 등도 온톨로지 내부에 포함되어 있습니다.
 주요 구성 요소
-![[_attachments/notion/Palantir-Ontology-Architecture-리뷰/2b4172a556d680079bf7fdc4b1478940.png]]
-![[_attachments/notion/Palantir-Ontology-Architecture-리뷰/2b4172a556d6808fa27bea0043b69f84.png]]
+![[attachments/2b4172a556d680079bf7fdc4b1478940.png]]
+![[attachments/2b4172a556d6808fa27bea0043b69f84.png]]
 - Object Type(객체 타입) 
   - 조직 내 Entity 또는 Event를 나타내는 스키마의 정의
   - 고객, 주문, 자산취득 등이 될 수 있음.

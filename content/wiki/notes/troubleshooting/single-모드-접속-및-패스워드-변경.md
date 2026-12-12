@@ -41,20 +41,20 @@ Centos7 기준입니다.
 1. os 진입
 1. e 버튼을 눌러 edit모드 진입
 1. 화면내용의 rhgb quiet 부분을 아래와 같이 변경합니다
-  ![[_attachments/notion/single-모드-접속-및-패스워드-변경/245172a556d68120820fc993d6974ea5.png]]
+  ![[attachments/245172a556d68120820fc993d6974ea5.png]]
 1. init=/bin/bash 로 변경
   1. rhgb quiet을 init=/bin/bash 로 변경합니다
-  ![[_attachments/notion/single-모드-접속-및-패스워드-변경/245172a556d681c8bb0fd639d536e953.png]]
+  ![[attachments/245172a556d681c8bb0fd639d536e953.png]]
 1. init=/bin/bash 로 변경후 Ctrl + x 을 눌러 싱글모드로 진입합니다
 1. single 모드로 진입후 / 를 마운트 합니다
   1. mount -o remount,rw /
-    ![[_attachments/notion/single-모드-접속-및-패스워드-변경/245172a556d681808175f86955b66b9a.png]]
+    ![[attachments/245172a556d681808175f86955b66b9a.png]]
 1. root 패스워드를 변경합니다
-  ![[_attachments/notion/single-모드-접속-및-패스워드-변경/245172a556d681b692a3fff23e39f5e8.png]]
+  ![[attachments/245172a556d681b692a3fff23e39f5e8.png]]
 1. touch /.autorelabel
   1. touch /.autorelabel
   1. selinux 와 관련된 부분입니다서버에Selinux 기능을 [ disable ] 꺼놨다면 위 명령을 안하셔도 됩니다Selinux 기능을 [ enforcing ] 적용이 되어있다면 위 명령을 실행하셔야 합니다
-  ![[_attachments/notion/single-모드-접속-및-패스워드-변경/245172a556d68133904bee6467ebb541.png]]
+  ![[attachments/245172a556d68133904bee6467ebb541.png]]
 1. reboot
 ### 참고자료
 > [!note] [https://blog.servis.co.kr/index.php/2021/08/05/centos7-single/](https://blog.servis.co.kr/index.php/2021/08/05/centos7-single/)

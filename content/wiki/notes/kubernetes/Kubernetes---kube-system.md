@@ -38,7 +38,7 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 ## 정리 내용
 
 ## Kube-system 컴포넌트의 이해
-![[_attachments/notion/Kubernetes---kube-system/245172a556d68114b90cc73ef2bf995b.png]]
+*(그림 생략: 저작권)*
 ### 큐브 API서버 
 - kubernetes System 컴포넌트는 오직 API서버와 통신
 - 컴포넌트간 통신 x
@@ -50,7 +50,7 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
   - 승인 제어 플러그인 - 요청 리소스 확인/수정
   - 리소스 검증 및 영구 저
 ### 큐브 컨트롤러 매니저
-![[_attachments/notion/Kubernetes---kube-system/245172a556d681409e92f1f8ef740557.png]]
+*(그림 생략: 저작권)*
 ### 큐브 스케쥴러
 - 일반적으로 실행 할 노드를 직접 정해주지 않음
 - 요청 받은 리소스를 어느 노드에서 실행할지 결정하는 역할
@@ -60,7 +60,7 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 ```yaml
 kubectl get pod -n kube-system
 ```
-![[_attachments/notion/Kubernetes---kube-system/245172a556d681a6ab71ed28e167777e.png]]
+![[attachments/245172a556d681a6ab71ed28e167777e.png]]
 #### yaml파일 저장 위치확
 ```yaml
 ls /etc/kubernetes/manifests/
@@ -76,9 +76,9 @@ ls /etc/kubernetes/manifests/
 - etcd는 데이터베이스다!
 - Key - value 데이터 셋 형식으로 구성
 - 다중 Key - value 가능
-![[_attachments/notion/Kubernetes---kube-system/245172a556d68110b688c394e1c0779c.png]]
+*(그림 생략: 저작권)*
 
-![[_attachments/notion/Kubernetes---kube-system/245172a556d68146b7e1f989a33e0f59.png]]
+*(그림 생략: 저작권)*
 - etcdctl 명령어가 필요 → 다운받아야함
 ```yaml
 wget https://github.com/etcd-io/etcd/releases/download/v3.5.6/etcd-v3.5.6-linux-amd64.tar.gz

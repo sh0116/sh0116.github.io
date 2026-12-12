@@ -60,11 +60,11 @@ CS적 의미는 사용자의 요구에 맞게 서비스를 제공하는 것 으�
 ### 정적 프로비저닝
 K8S관리자가 수동으로 저장소를 생성하고 PV로 연결한다.
 개발자는 PVC를 PV로 바인딩하여 스토리지를 이용한
-![[_attachments/notion/프로비저닝(Provisioning)-이란/245172a556d68105af6dd280955a706e.png]]
+![[attachments/245172a556d68105af6dd280955a706e.png]]
 ### 동적 프로비저닝
 정적 프로비저닝과 달리 미리 저장소를 생성하지 않고 Storage Class를 생성하여 쿠버네티스에 요청한다. k8s는 해당 클래스를 구성 및 생성한다.
 생성된 클래스에 PVC를 통해 바인딩한다
-![[_attachments/notion/프로비저닝(Provisioning)-이란/245172a556d6810b8f84f9a6dc0c0860.png]]
+![[attachments/245172a556d6810b8f84f9a6dc0c0860.png]]
 - StorageClass를 사용하려면 클라우드와 같은 가상화 디스크가 필요하다.
   - [https://kubernetes.io/docs/concepts/storage/storage-classes/](https://kubernetes.io/docs/concepts/storage/storage-classes/)
 #### Storage Class AWS예제
@@ -83,7 +83,7 @@ mountOptions:
 volumeBindingMode: Immediate
 ```
 ### 동적 프로비저닝 동작 순서
-![[_attachments/notion/프로비저닝(Provisioning)-이란/245172a556d6815e8534c29a287854bd.png]]
+*(그림 생략: 저작권)*
 ## PV 리소스 반환의 옵션 3가지
 #### Retain(보존)
 Retain 반환 정책은 리소스를 수동으로 반환할 수 있게 한다. 퍼시스턴트볼륨클레임이 삭제되면 퍼시스턴트볼륨은 여전히 존재하며 볼륨은 "릴리스 된" 것으로 간주된다. 그러나 이전 요청자의 데이터가 여전히 볼륨에 남아 있기 때문에 다른 요청에 대해서는 아직 사용할 수 없다. 관리자는 다음 단계에 따라 볼륨을 수동으로 반환할 수 있다.

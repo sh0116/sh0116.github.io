@@ -53,18 +53,18 @@ kubectl create -f yaml파일 이름
 ```
 > [!note] k get pod → default ns가 기본값 → 기본값 바꾸고 싶으면 
 ~/.kube/config에서 namespace추가
-![[_attachments/notion/Kubernetes---NameSpace/245172a556d6810d9c53fb18776b71f9.png]]
+![[attachments/245172a556d6810d9c53fb18776b71f9.png]]
 ## NameSpace 연습문제
 - 현재 시스템에는 몇 개의 Namespace가 존재하는가?
   ```yaml
 kubectl get ns
   ```
-  ![[_attachments/notion/Kubernetes---NameSpace/245172a556d681db9383f83a27b722c3.png]]
+  ![[attachments/245172a556d681db9383f83a27b722c3.png]]
 - Kube-system에는 몇 개의 포드가 존재하는가?
   ```yaml
 kubectl get pod -n kube-system
   ```
-  ![[_attachments/notion/Kubernetes---NameSpace/245172a556d681dfb5d6def7494a4a60.png]]
+  ![[attachments/245172a556d681dfb5d6def7494a4a60.png]]
 - ns-jenkins 네임스페이스를 생성하고 jenkins포드를 배치하라
   - pod image: jenkins
   - pod name : jenkins
@@ -76,7 +76,7 @@ kubectl run jenkins --image=jenkins/jenkins --port 80 -n ns-jenkins
   ```
 - coredns 는 어는 네임스페이스에 속해있는가?
   - Kube-system Namespace에 속함
-  ![[_attachments/notion/Kubernetes---NameSpace/245172a556d6814c9fe0eefd0be23ccb.png]]
+  ![[attachments/245172a556d6814c9fe0eefd0be23ccb.png]]
 
 ## 출처
 

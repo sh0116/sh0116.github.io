@@ -36,17 +36,17 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 ## 정리 내용
 
 ## Kube Proxy
-![[_attachments/notion/Kubernetes---Kube-Proxy/245172a556d681a6a644dffd339c97a2.png]]
+*(그림 생략: 저작권)*
 각 Node 안쪽에 Kube-proxy가 위치한것을 볼 수 있다.
 #### Kube-Proxy란
 K8s에서 Network를 담당하는 컴포넌트이다.
 각 Node에 Proxy가 하나씩 있고, DaemonSet형태로 Kubernetes에 존재한다.
-![[_attachments/notion/Kubernetes---Kube-Proxy/245172a556d68154a2bbed32d8ab6583.png]]
-![[_attachments/notion/Kubernetes---Kube-Proxy/245172a556d68157914aca4d21280c56.png]]
+![[attachments/245172a556d68154a2bbed32d8ab6583.png]]
+*(그림 생략: 저작권)*
 클라이언트(사용)가 쿠버네티스 API로 정의한 서비스에 연결할 수 있도록 해주는 역할을 한다. 서비스의 IP와 Port로 들어온 접속을 서비스를 지원하는 POD중 하나로 연결해 준다.
-![[_attachments/notion/Kubernetes---Kube-Proxy/245172a556d6812d8647c4105a66d2f7.png]]
+*(그림 생략: 저작권)*
 커널 iptables를 활용하여 연결한다.
-![[_attachments/notion/Kubernetes---Kube-Proxy/245172a556d6814f87f7d9e9ea50a25c.png]]
+![[attachments/245172a556d6814f87f7d9e9ea50a25c.png]]
 
 ## 출처
 

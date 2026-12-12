@@ -35,7 +35,7 @@ Palantir Ontology 구현 방식 리뷰
 ## 정리 내용
 
 ### Ontology Layer 
-![[_attachments/notion/Palantir-Ontology-구현-방식-리뷰/2b4172a556d68021a39dc60bb4fd6407.png]]
+*(그림 생략: 저작권)*
 데이터 수집/전처리/적재(일반, 대규모, 실시간)
 1. 데이터 처리 Workflow 
   - PDF, 문서, 이미지와 같은 비정형 데이터(Media Sets이라고 불림)을 수집하고, 데이터를 파싱하는 과정은 블랙박스의 형태가 아닌 Python/Java등 로직을 통해 변환한다.

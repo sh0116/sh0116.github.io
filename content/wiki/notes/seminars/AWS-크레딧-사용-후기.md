@@ -33,8 +33,8 @@ AWS 세미나 리뷰
 
 ## 정리 내용
 
-![[_attachments/notion/AWS-크레딧-사용-후기/245172a556d681e2ac2ee85c62e18392.png]]
-![[_attachments/notion/AWS-크레딧-사용-후기/245172a556d6814f9f3ae70897c0ab88.png]]
+![[attachments/245172a556d681e2ac2ee85c62e18392.png]]
+![[attachments/245172a556d6814f9f3ae70897c0ab88.png]]
 개꿀..
 
 ## 출처

@@ -40,15 +40,15 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 - 프론트엔드는 다시 백엔드 데이터베이스로 연결
 - pod의 IP가 변결 될 때마다 재설정 하지 않도록 해야함
 - → 결론 : 로드벨런싱 기
-![[_attachments/notion/Kubernetes---Service-란/245172a556d681a9a2cbc342c02dcbc5.png]]
+*(그림 생략: 저작권)*
 ### 서비스 세션 고정하기✨
 > [!note] 여러 POD에 세션이 모두 다르다 따라서 한 IP에서 들어갈 POD를 고정해주는 작업
 → sessionAffinity → 세션 친밀감(?) → ClientIP 를 넣으면 한 POD에 배정된다.
-![[_attachments/notion/Kubernetes---Service-란/245172a556d68167a00edafa324fa305.png]]
+*(그림 생략: 저작권)*
 http-go-5768858844-p99jx로 고정된것을 
 확인할 수 있다.
 
-![[_attachments/notion/Kubernetes---Service-란/245172a556d681ea8a98d6004895fddf.png]]
+![[attachments/245172a556d681ea8a98d6004895fddf.png]]
 
 ## 출처
 

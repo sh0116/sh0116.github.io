@@ -51,9 +51,9 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
   - 같은 호스트 이름 및 네트워크 인터페이스 공유(포트 충돌 주의)
   - POD의 모든 컨테이너는 동일한 IPC Namespace를 공유 IPC를 통해서 통신 가능
 ### 네트워크 구조
-![[_attachments/notion/Kubernetes---POD란/245172a556d6817199bbd0e8a688d1b9.png]]
+*(그림 생략: 저작권)*
 ### 컨테이너를 POD 전체에 적절하게 구성하는 방법
-![[_attachments/notion/Kubernetes---POD란/245172a556d6815b95bee1e0e491c24b.png]]
+*(그림 생략: 저작권)*
 ## POD 구성 Yaml파일
 #### 파일 구성 요소
 - apiVersion : Kubernetes API버전을 가르킴

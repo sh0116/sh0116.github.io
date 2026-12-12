@@ -40,12 +40,12 @@ LLM 기술 흐름과 구현 포인트를 비교하기 위한 기술 노트입니
 ## Transfomer model 최적화 - KV Cache, PagedAttention, vLLM
 Transfomer 모델을 최적화하기 위한 방식 KV Cache와 해당 방법의 단점을 보완한 Paged KV Cache방식 그리고 실제 응용 사례인 vLLM을 소개하는 페이지이다. 
 ### KV Cache
-![[_attachments/notion/Transfomer-model-최적화---KV-Cache,-PagedAttention,-vLLM/245172a556d68144bcd6f0515b53ae43.png]]
+*(그림 생략: 저작권)*
 트랜스포머 모델의 Attention 매커니즘을 짧게 소개하자면 Scaled Dot-Product Attention 연산을 여러 겹 올린 Multi-Head Attention 이 기본적이다.
 이 모델 구조에서 Scaled Dot-Product Attention 연산을 반복적으로 수행하게 되는데 이 과정에서 중복된 연산이 많이 일어난다. 
 Decoder에서 토큰을 생성하면서 Scaled Dot-Product Attention을 반복적으로 수행하는 과정 속에서 이전 토큰들의 계산을 중복적으로 계산을 하는데 이 과정을 Cache를 통해서 일정량의 저장비용을 통해 연산비용을 줄이는 기술이 KV Cache이다!
 (KV Cahce인 이유는Key와 Value 영역의 정보를 Cache하기 때문에)
-![[_attachments/notion/Transfomer-model-최적화---KV-Cache,-PagedAttention,-vLLM/245172a556d6819a9873f81162a76b1e.png]]
+*(그림 생략: 저작권)*
 결국 백터의 내적 계산을 반복적으로 수행하는 것 이기 때문에
 K^t에서 Token1,2,3을 기억하고 있다면 Token 4의 Attention을 구할 때 굳이 1,2,3을 다시 계산할 필요가 없다. 
 #### KV 캐싱 문제점
@@ -58,7 +58,7 @@ KV캐시는 동적으로 커졌다가, 작아졌다가 하기 때문에 항상 �
 1. 외부 단편화(External Fragmentation) - 메모링 할당/해제 작업 시 작은 메모리 공간들이 생기고 총 사용 가능한 메모리는 많지만, 실제 사용 가능한 메모리는 없는 현상이 생김 ( 작은 메모리들이라 연속된 할당이 불가능 )
 1. 메모리 공유 불가능, ( 병렬 샘플링, Beam Search같은 병렬 디코딩 방식을 사용하는데, 연속된 공간에서 KV 캐시들이 할당되어 공유가 불가능합니다.) 
 
-![[_attachments/notion/Transfomer-model-최적화---KV-Cache,-PagedAttention,-vLLM/245172a556d6818daed1e8adb163e05b.png]]
+*(그림 생략: 저작권)*
 #### 참조
 
 ## 출처

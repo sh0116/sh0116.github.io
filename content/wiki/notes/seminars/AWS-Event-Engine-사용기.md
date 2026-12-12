@@ -41,7 +41,7 @@ Email One-Time Password (OTP) 버튼을 누릅니다.
 다음 화면에서 AWS Console 버튼을 누르면 콘솔에 로그인할 수 있는 로그인 링크를 받을 수 있습니다.
 Open AWS Console 버튼을 누르면 AWS Console 창으로 접속할 수 있습니다. 또한, CLI 환경을 위한 Access Key와 Secret Access Key도 확인할 수 있습니다.
 위의 단계를 모두 수행했다면 실습을 시작할 수 있습니다.
-![[_attachments/notion/AWS-Event-Engine-사용기/245172a556d681b08bf5ea8de683b1c6.png]]
+![[attachments/245172a556d681b08bf5ea8de683b1c6.png]]
 
 ## 출처
 

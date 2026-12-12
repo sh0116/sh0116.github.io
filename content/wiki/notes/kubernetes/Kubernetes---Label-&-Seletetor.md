@@ -49,14 +49,14 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
   - app : 애플리케이션 구성요소, 마이크로 서비스 유형 지정
   - rel : 애플리케이션의 버전 지정 (release)
 #### 레이블을 이용한 포드 구성 ( 가로 app / 세로 rel )
-![[_attachments/notion/Kubernetes---Label-&-Seletetor/245172a556d6812c8e0ffdc12dddcbed.png]]
+*(그림 생략: 저작권)*
 ### 레이블 생성 방법
 ```go
 yaml 파일 생성 후 
 kubectl create -f 파일
 ```
 
-![[_attachments/notion/Kubernetes---Label-&-Seletetor/245172a556d68198a6d7ebf15fb03c5d.png]]
+*(그림 생략: 저작권)*
 ```go
 kubectl label pod 파드명 test=pod
 ```
@@ -78,7 +78,7 @@ kubectl get pod --show-labels -l 'env!=test,rel=beta' # and연산
 kubectl get pod --show-labels -l 'env in (test)' # key/value 비교
 ```
 ### 확장 가능한 쿠버네티스 레이블 예제 - 네이밍
-![[_attachments/notion/Kubernetes---Label-&-Seletetor/245172a556d6811a886fdc2e2ceaf751.png]]
+*(그림 생략: 저작권)*
 ### 셀렉터 공식 문서 (일치성 기준 요건)
 펼치기
 #### 일치성 기준 요건
