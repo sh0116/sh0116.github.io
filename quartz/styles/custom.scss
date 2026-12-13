@@ -50,20 +50,21 @@
 }
 
 // Latin glyphs come from the theme fonts; Hangul falls back to Noto Sans KR.
+// The site is always dark (no theme toggle): :root carries the theme's dark tones.
 :root {
   --bodyFont: "iA Writer Quattro S", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic",
     sans-serif !important;
   --headerFont: Optima, "Recursive S", "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic",
     sans-serif !important;
 
-  --sf-bg2: #f5f6f9;
-  --sf-bg3: #eff0f5;
-  --sf-bg4: #e6e7f0;
-  --sf-bg5: #d9dbe8;
-  --sf-muted: #434a70;
-  --sf-alt-heading: #5460ab;
-  --sf-secondary-accent: #c67e3f;
-  --sf-hover-accent: #dc388f;
+  --sf-bg2: #1e2029;
+  --sf-bg3: #23252f;
+  --sf-bg4: #272935;
+  --sf-bg5: #303241;
+  --sf-muted: #b0b3c4;
+  --sf-alt-heading: #8c96d9;
+  --sf-secondary-accent: #da975d;
+  --sf-hover-accent: #ed5aa8;
 }
 
 :root[saved-theme="dark"] {
@@ -181,7 +182,7 @@ pre {
   line-height: 1.3;
 }
 .page article table tbody tr:nth-child(odd) {
-  background-color: hsla(0, 0%, 0%, 0.03);
+  background-color: hsla(0, 0%, 0%, 0.2);
 }
 :root[saved-theme="dark"] .page article table tbody tr:nth-child(odd) {
   background-color: hsla(0, 0%, 0%, 0.2);

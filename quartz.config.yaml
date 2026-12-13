@@ -25,15 +25,15 @@ configuration:
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#fbfcfd"
-        lightgray: "#d9dbe8"
-        gray: "#969dc0"
-        darkgray: "#1f295c"
-        dark: "#191c29"
-        secondary: "#1396a0"
-        tertiary: "#dc388f"
-        highlight: rgba(19, 150, 160, 0.15)
-        textHighlight: "#c67e3f40"
+        light: "#1a1c23"
+        lightgray: "#303241"
+        gray: "#575c75"
+        darkgray: "#c3c8df"
+        dark: "#d3d5de"
+        secondary: "#18c1cd"
+        tertiary: "#ed5aa8"
+        highlight: rgba(24, 193, 205, 0.15)
+        textHighlight: "#da975d40"
       darkMode:
         light: "#1a1c23"
         lightgray: "#303241"
@@ -71,7 +71,7 @@ plugins:
     enabled: true
     options:
       theme:
-        light: github-light
+        light: github-dark
         dark: github-dark
       keepBackground: false
     order: 20
