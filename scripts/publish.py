@@ -11,11 +11,16 @@ Rules (fail closed):
   * referenced attachments are copied from <vault>/_attachments
   * files previously published but no longer eligible are removed
 
-Usage:
-  python3 scripts/publish.py            # dry run, prints report
-  python3 scripts/publish.py --apply    # write into ./content
+Publishing needs a human's approval of the exact preview (vault AGENTS.md §6.7):
+  python3 scripts/publish.py                         # preview: new / changed / removed / blocked + approval code
+  python3 scripts/publish.py --diff                  # same, with a diff of each changed note
+  python3 scripts/publish.py --apply --approve CODE  # write into ./content; refused if the plan changed
+The approval code is a hash of everything the apply would write and remove, so an apply can
+only ever do what was previewed. Committing and pushing content/ is a separate, manual step.
 """
 import argparse
+import difflib
+import hashlib
 import json
 import os
 import re
@@ -93,15 +98,24 @@ def load_allow():
     return allowed
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--vault", default=os.environ.get("VAULT", str(Path.home() / "vault")))
-    ap.add_argument("--apply", action="store_true")
-    args = ap.parse_args()
+def note_hits(rel, text, allowed):
+    hits = []
+    for name, rx in BLOCK_RE.items():
+        if (str(rel), name) in allowed or (str(rel), "*") in allowed:
+            continue
+        for i, line in enumerate(text.splitlines(), 1):
+            if rx.search(line):
+                hits.append((name, i))
+                break
+    return hits
 
-    vault = Path(args.vault)
-    wiki = vault / "wiki"
-    att_dir = vault / "_attachments"
+
+def build_plan(vault, content=None, manifest=None):
+    """Everything an apply would do, computed without writing anything."""
+    content = Path(content or CONTENT)
+    manifest = Path(manifest or MANIFEST)
+    vault = Path(vault)
+    wiki, att_dir = vault / "wiki", vault / "_attachments"
     allowed = load_allow()
 
     selected, blocked, skipped = [], [], 0
@@ -114,22 +128,14 @@ def main():
         if fm_value(fm, "public") != "true" or fm_value(fm, "draft") == "true" or fm_value(fm, "status") == "draft":
             skipped += 1
             continue
-        hits = []
-        for name, rx in BLOCK_RE.items():
-            if (str(rel), name) in allowed or (str(rel), "*") in allowed:
-                continue
-            for i, line in enumerate(text.splitlines(), 1):
-                if rx.search(line):
-                    hits.append((name, i))
-                    break
+        hits = note_hits(rel, text, allowed)
         if hits:
-            blocked.append((rel, hits))
+            blocked.append((f"wiki/{rel}", hits))
         else:
-            selected.append((p, rel, text))
+            selected.append((rel, text))
 
-    # attachments
     attachments = {}
-    for p, rel, text in selected:
+    for rel, text in selected:
         for m in IMG_RE.finditer(text):
             ref = m.group(1) or m.group(2)
             if ref.startswith(("http://", "https://", "data:")):
@@ -139,36 +145,99 @@ def main():
             if hit:
                 attachments[name] = hit
 
-    print(f"vault: {vault}")
-    print(f"publish: {len(selected)} notes, {len(attachments)} attachments | skipped (not public/draft): {skipped} | BLOCKED: {len(blocked)}")
-    for rel, hits in blocked:
-        print(f"  BLOCKED {rel}: " + ", ".join(f"{n}@L{ln}" for n, ln in hits))
+    # outputs: content-relative path -> bytes
+    outputs = {f"wiki/{rel}": rewrite_embeds(text, attachments).encode() for rel, text in selected}
+    outputs |= {f"attachments/{name}": src.read_bytes() for name, src in attachments.items()}
+    old = set(json.loads(manifest.read_text())) if manifest.exists() else set()
+    new, changed = [], []
+    for key, data in sorted(outputs.items()):
+        dest = content / key
+        if key not in old or not dest.exists():
+            new.append(key)
+        elif dest.read_bytes() != data:
+            changed.append(key)
+    removed = sorted(old - set(outputs))
+    digest = hashlib.sha256()
+    for key in new + changed:
+        digest.update(b"W " + key.encode() + b"\0" + hashlib.sha256(outputs[key]).digest())
+    for key in removed:
+        digest.update(b"R " + key.encode() + b"\0")
+    return {"vault": vault, "content": content, "manifest": manifest, "outputs": outputs,
+            "new": new, "changed": changed, "removed": removed, "blocked": blocked, "skipped": skipped,
+            "code": digest.hexdigest()[:10] if new or changed or removed else None}
 
-    if not args.apply:
-        print("dry run; use --apply to write")
-        return 0
 
-    old = set(json.loads(MANIFEST.read_text())) if MANIFEST.exists() else set()
-    new = set()
-    for p, rel, text in selected:
-        dest = CONTENT / "wiki" / rel
+def print_preview(plan, show_diff=False, out=None):
+    out = out or sys.stdout
+    notes = [k for k in plan["outputs"] if k.endswith(".md")]
+    print(f"vault: {plan['vault']}", file=out)
+    print(f"published after apply: {len(notes)} notes, {len(plan['outputs']) - len(notes)} attachments"
+          f" | not public/draft: {plan['skipped']}", file=out)
+    groups = [("NEW", "새로 나갈 것", plan["new"]), ("CHANGED", "바뀔 것", plan["changed"]),
+              ("REMOVED", "내려갈 것", plan["removed"])]
+    for tag, label, keys in groups:
+        print(f"\n{tag} {label}: {len(keys)}", file=out)
+        for key in keys:
+            line = f"  {key}"
+            if tag == "CHANGED" and key.endswith(".md"):
+                a = (plan["content"] / key).read_text(errors="ignore").splitlines()
+                b = plan["outputs"][key].decode(errors="ignore").splitlines()
+                diff = list(difflib.unified_diff(a, b, f"live/{key}", f"next/{key}", lineterm="", n=1))
+                plus = sum(1 for d in diff if d.startswith("+") and not d.startswith("+++"))
+                minus = sum(1 for d in diff if d.startswith("-") and not d.startswith("---"))
+                line += f"  (+{plus} -{minus})"
+                if show_diff:
+                    line += "\n" + "\n".join("    " + d for d in diff)
+            print(line, file=out)
+    print(f"\nBLOCKED 차단 (발행 안 됨): {len(plan['blocked'])}", file=out)
+    for key, hits in plan["blocked"]:
+        print(f"  {key}: " + ", ".join(f"{n}@L{ln}" for n, ln in hits), file=out)
+    if plan["code"]:
+        print(f"\n승인 코드: {plan['code']}", file=out)
+        print(f"적용(승인받은 뒤에만): python3 scripts/publish.py --apply --approve {plan['code']}", file=out)
+    else:
+        print("\n바뀔 것 없음", file=out)
+
+
+def apply(plan):
+    content = plan["content"]
+    for key in plan["new"] + plan["changed"]:
+        dest = content / key
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(rewrite_embeds(text, attachments))
-        new.add(str(dest.relative_to(CONTENT)))
-    for name, src in attachments.items():
-        dest = CONTENT / "attachments" / name
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy2(src, dest)
-        new.add(str(dest.relative_to(CONTENT)))
-    for stale in old - new:
-        f = CONTENT / stale
+        dest.write_bytes(plan["outputs"][key])
+    for key in plan["removed"]:
+        f = content / key
         if f.exists():
             f.unlink()
-    for d in sorted((CONTENT / "wiki").rglob("*"), reverse=True):
+    for d in sorted((content / "wiki").rglob("*"), reverse=True):
         if d.is_dir() and not any(d.iterdir()):
             d.rmdir()
-    MANIFEST.write_text(json.dumps(sorted(new), ensure_ascii=False, indent=1))
-    print(f"written to {CONTENT} (removed {len(old - new)} stale)")
+    plan["manifest"].write_text(json.dumps(sorted(plan["outputs"]), ensure_ascii=False, indent=1))
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--vault", default=os.environ.get("VAULT", str(Path.home() / "vault")))
+    ap.add_argument("--diff", action="store_true", help="show a diff of each changed note")
+    ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--approve", metavar="CODE", help="approval code printed by the preview")
+    args = ap.parse_args(argv)
+
+    plan = build_plan(args.vault)
+    if not args.apply:
+        print_preview(plan, args.diff)
+        return 0
+    if plan["code"] is None:
+        print("바뀔 것 없음; 적용하지 않는다")
+        return 0
+    if args.approve != plan["code"]:
+        print_preview(plan)
+        why = "승인 코드가 필요하다" if not args.approve else "미리보기 뒤에 내용이 바뀌었다"
+        print(f"\n적용 거부: {why}. 위 미리보기를 다시 승인받고 새 코드로 실행한다.", file=sys.stderr)
+        return 2
+    apply(plan)
+    print(f"written to {plan['content']}: new {len(plan['new'])}, changed {len(plan['changed'])},"
+          f" removed {len(plan['removed'])}. 다음: git diff 확인 → commit → push")
     return 0
 
 
