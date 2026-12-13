@@ -12,6 +12,7 @@ notion_id: "23f172a5-56d6-80ab-997f-f1d09faa757b"
 notion_url: "https://www.notion.so/LLM-RoPE-Rotary-Positional-Embedding-23f172a556d680ab997ff1d09faa757b"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/LLM-목차|LLM]]"
 ---
 
 # [LLM 원리 이해] RoPE : Rotary Positional Embedding
@@ -33,7 +34,7 @@ LLM 기술 흐름과 구현 포인트를 비교하기 위한 기술 노트입니
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/LLM|LLM]]
+- [[wiki/mocs/LLM-목차|LLM]]
 
 ## 정리 내용
 

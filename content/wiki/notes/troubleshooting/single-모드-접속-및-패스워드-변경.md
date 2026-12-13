@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-80ec-b381-d2e88394c8df"
 notion_url: "https://www.notion.so/single-245172a556d680ecb381d2e88394c8df"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/트러블슈팅|트러블슈팅]]"
 ---
 
 # single 모드 접속 및 패스워드 변경

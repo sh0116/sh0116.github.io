@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-800f-b44b-f9a7321f1e1b"
 notion_url: "https://www.notion.so/Github-245172a556d6800fb44bf9a7321f1e1b"
 type: note
 updated: 2026-12-13
+up: "[[wiki/mocs/프로젝트|프로젝트]]"
 ---
 
 # 토이 프로젝트 - Github 잔디 깎기 도구 

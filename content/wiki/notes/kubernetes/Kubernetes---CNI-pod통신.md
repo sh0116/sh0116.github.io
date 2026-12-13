@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-8015-a6a8-fac6e4eca7f6"
 notion_url: "https://www.notion.so/Kubernetes-CNI-pod-245172a556d68015a6a8fac6e4eca7f6"
 type: note
 updated: 2026-12-13
+up: "[[wiki/mocs/Kubernetes-목차|Kubernetes]]"
 ---
 
 # Kubernetes - CNI pod통신 
@@ -31,7 +32,7 @@ CNI(Container Network Interface)가 무엇인지, 쿠버네티스 네트워크 �
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/Kubernetes|Kubernetes]]
+- [[wiki/mocs/Kubernetes-목차|Kubernetes]]
 - 관련 노트: [[Kubernetes---네트워크]]
 
 ## 정리 내용

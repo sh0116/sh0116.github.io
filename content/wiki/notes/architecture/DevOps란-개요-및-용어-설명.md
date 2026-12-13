@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-8065-830f-ef9ac557e10c"
 notion_url: "https://www.notion.so/DevOps-245172a556d68065830fef9ac557e10c"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/아키텍처와-기술-소개|아키텍처와 기술 소개]]"
 ---
 
 # DevOps란? 개요 및 용어 설명 

@@ -12,6 +12,7 @@ notion_id: "27c172a5-56d6-8079-bc9d-d282e61053ed"
 notion_url: "https://www.notion.so/NVIDIA-DCGM-Issue-Error-starting-nv-hostengine-DCGM-initialization-error-27c172a556d68079bc9dd282e61053ed"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/트러블슈팅|트러블슈팅]]"
 ---
 
 # [NVIDIA DCGM Issue]Error starting nv-hostengine: DCGM initialization error

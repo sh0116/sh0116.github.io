@@ -13,6 +13,7 @@ notion_url: "https://www.notion.so/AWS-Demogo-Prime-245172a556d680619033dd70e3ae
 type: note
 updated: 2026-12-13
 aliases: ["wiki/notes/seminars/AWS-Event-Engine-사용기"]
+up: "[[wiki/mocs/세미나|세미나]]"
 ---
 
 # AWS Demogo Prime 

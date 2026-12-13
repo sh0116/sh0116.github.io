@@ -13,6 +13,7 @@ notion_url: "https://www.notion.so/Kubernetes-245172a556d680808be4f391a8c89163"
 type: note
 updated: 2026-12-13
 aliases: ["wiki/notes/kubernetes/Kubernetes---Service-란", "wiki/notes/kubernetes/Kubernetes---Kube-Proxy"]
+up: "[[wiki/mocs/Kubernetes-목차|Kubernetes]]"
 ---
 
 # Kubernetes - 네트워크 
@@ -33,7 +34,7 @@ aliases: ["wiki/notes/kubernetes/Kubernetes---Service-란", "wiki/notes/kubernet
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/Kubernetes|Kubernetes]]
+- [[wiki/mocs/Kubernetes-목차|Kubernetes]]
 
 ## 관련 노트
 

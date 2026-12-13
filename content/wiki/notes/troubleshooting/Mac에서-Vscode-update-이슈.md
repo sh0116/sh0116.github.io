@@ -12,6 +12,7 @@ notion_id: "24f172a5-56d6-80ec-a256-dc4c2a515487"
 notion_url: "https://www.notion.so/Mac-Vscode-update-24f172a556d680eca256dc4c2a515487"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/트러블슈팅|트러블슈팅]]"
 ---
 
 # Mac에서 Vscode update 이슈

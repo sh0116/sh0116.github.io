@@ -12,6 +12,7 @@ notion_id: "23b172a5-56d6-80a2-86c5-d855701e5a73"
 notion_url: "https://www.notion.so/vLLM-Issue-TypeError-can-t-multiply-sequence-by-non-int-of-type-str-23b172a556d680a286c5d855701e5a73"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/트러블슈팅|트러블슈팅]]"
 ---
 
 # [vLLM Issue] TypeError: can't multiply sequence by non-int of type 'str'

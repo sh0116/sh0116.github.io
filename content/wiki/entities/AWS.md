@@ -6,6 +6,7 @@ updated: 2026-12-13
 tags: [entity, cloud, aws]
 status: seed
 public: true
+up: "[[wiki/entities/_index|Entity Index]]"
 ---
 
 # AWS

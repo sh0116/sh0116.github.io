@@ -12,6 +12,7 @@ notion_id: "247172a5-56d6-8058-9632-d83f4a7ffe57"
 notion_url: "https://www.notion.so/LLM-OpenAI-GPT-OSS-247172a556d680589632d83f4a7ffe57"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/LLM-목차|LLM]]"
 ---
 
 # [LLM] OpenAI GPT-OSS 리뷰
@@ -33,7 +34,7 @@ LLM 기술 흐름과 구현 포인트를 비교하기 위한 기술 노트입니
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/LLM|LLM]]
+- [[wiki/mocs/LLM-목차|LLM]]
 
 ## 정리 내용
 

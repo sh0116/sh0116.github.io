@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-801b-bb23-c963dbb4b0f8"
 notion_url: "https://www.notion.so/EKS-245172a556d6801bbb23c963dbb4b0f8"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/세미나|세미나]]"
 ---
 
 # EKS 핸즈온 

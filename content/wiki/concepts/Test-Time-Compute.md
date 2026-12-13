@@ -6,6 +6,7 @@ updated: 2026-05-31
 tags: [concept, llm, inference]
 status: seed
 public: true
+up: "[[wiki/concepts/_index|Concept Index]]"
 ---
 
 # Test-Time Compute
@@ -14,6 +15,6 @@ public: true
 
 ## Related
 
-- [[wiki/mocs/LLM|LLM]]
+- [[wiki/mocs/LLM-목차|LLM]]
 - [[wiki/notes/llm/Scaling-LLM-Test-Time-Compute-Optimally-can-be-More-Effective-than-Scaling-Model-Parameter|Scaling LLM Test-Time Compute 논문 리뷰]]
 - [[wiki/notes/llm/Test-Time-Compute-역스케일링(Inverse-Scaling)-요약과-실무-대응-가이드|Test-Time Compute 역스케일링]]

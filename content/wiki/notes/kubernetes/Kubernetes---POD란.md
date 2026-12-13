@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-8010-81a8-df4be27b44c0"
 notion_url: "https://www.notion.so/Kubernetes-POD-245172a556d6801081a8df4be27b44c0"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/Kubernetes-목차|Kubernetes]]"
 ---
 
 # Kubernetes - POD란? 
@@ -33,7 +34,7 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/Kubernetes|Kubernetes]]
+- [[wiki/mocs/Kubernetes-목차|Kubernetes]]
 
 ## 정리 내용
 

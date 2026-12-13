@@ -12,6 +12,7 @@ notion_id: "23b172a5-56d6-804c-a665-f78e951d8501"
 notion_url: "https://www.notion.so/vLLM-Issue-ValueError-The-output_size-of-gate-s-and-up-s-weight-192-is-not-divisible-by-weight--23b172a556d6804ca665f78e951d8501"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/트러블슈팅|트러블슈팅]]"
 ---
 
 # [vLLM Issue]: ValueError: The output_size of gate's and up's weight = 192 is not divisible by weight quantization block_n = 128

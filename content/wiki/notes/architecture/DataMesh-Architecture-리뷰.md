@@ -12,6 +12,7 @@ notion_id: "2b4172a5-56d6-80b9-8459-fa7190afe4e9"
 notion_url: "https://www.notion.so/DataMesh-Architecture-2b4172a556d680b98459fa7190afe4e9"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/아키텍처와-기술-소개|아키텍처와 기술 소개]]"
 ---
 
 # DataMesh Architecture 리뷰

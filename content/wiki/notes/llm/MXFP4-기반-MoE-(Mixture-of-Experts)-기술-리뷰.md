@@ -12,6 +12,7 @@ notion_id: "247172a5-56d6-80df-b7c2-c24dfeec418b"
 notion_url: "https://www.notion.so/MXFP4-MoE-Mixture-of-Experts-247172a556d680dfb7c2c24dfeec418b"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/LLM-목차|LLM]]"
 ---
 
 # MXFP4 기반 MoE (Mixture‑of‑Experts) 기술 리뷰
@@ -33,7 +34,7 @@ LLM 기술 흐름과 구현 포인트를 비교하기 위한 기술 노트입니
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/LLM|LLM]]
+- [[wiki/mocs/LLM-목차|LLM]]
 
 ## 정리 내용
 

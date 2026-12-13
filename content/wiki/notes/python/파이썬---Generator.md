@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-803b-8102-f1d566fa353a"
 notion_url: "https://www.notion.so/Generator-245172a556d6803b8102f1d566fa353a"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/Python-목차|Python]]"
 ---
 
 # 파이썬 - Generator 
@@ -33,7 +34,7 @@ Python Language
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/Python|Python]]
+- [[wiki/mocs/Python-목차|Python]]
 
 ## 정리 내용
 

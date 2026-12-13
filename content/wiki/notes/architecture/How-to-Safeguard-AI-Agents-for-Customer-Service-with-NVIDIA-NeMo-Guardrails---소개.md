@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-8004-83b9-c5299cecd414"
 notion_url: "https://www.notion.so/How-to-Safeguard-AI-Agents-for-Customer-Service-with-NVIDIA-NeMo-Guardrails-245172a556d6800483b9c5299cecd414"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/아키텍처와-기술-소개|아키텍처와 기술 소개]]"
 ---
 
 # How to Safeguard AI Agents for Customer Service with NVIDIA NeMo Guardrails - 소개 

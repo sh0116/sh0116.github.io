@@ -6,6 +6,7 @@ updated: 2026-05-31
 tags: [concept, quantization, llm]
 status: seed
 public: true
+up: "[[wiki/concepts/_index|Concept Index]]"
 ---
 
 # Quantization

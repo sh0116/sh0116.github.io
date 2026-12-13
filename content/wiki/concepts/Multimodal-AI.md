@@ -6,6 +6,7 @@ updated: 2026-12-13
 tags: [concept, multimodal-ai]
 status: seed
 public: true
+up: "[[wiki/concepts/_index|Concept Index]]"
 ---
 
 # Multimodal AI

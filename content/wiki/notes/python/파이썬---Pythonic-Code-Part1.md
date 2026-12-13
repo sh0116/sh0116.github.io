@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-8079-a870-f77e7a7fc93f"
 notion_url: "https://www.notion.so/Pythonic-Code-Part1-245172a556d68079a870f77e7a7fc93f"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/Python-목차|Python]]"
 ---
 
 # 파이썬 - Pythonic Code Part1 
@@ -33,7 +34,7 @@ Python Language
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/Python|Python]]
+- [[wiki/mocs/Python-목차|Python]]
 
 ## 정리 내용
 

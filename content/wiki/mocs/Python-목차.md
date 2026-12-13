@@ -7,6 +7,8 @@ title: "Python"
 created: 2026-05-30
 updated: 2026-07-07
 tags: [moc, wiki]
+aliases: ["wiki/mocs/Python"]
+up: "[[wiki/mocs/Knowledge Base|Knowledge Base]]"
 ---
 
 # Python

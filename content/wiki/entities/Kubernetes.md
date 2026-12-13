@@ -6,6 +6,7 @@ updated: 2026-05-31
 tags: [entity, platform, kubernetes]
 status: seed
 public: true
+up: "[[wiki/entities/_index|Entity Index]]"
 ---
 
 # Kubernetes
@@ -14,6 +15,6 @@ public: true
 
 ## Related
 
-- [[wiki/mocs/Kubernetes|Kubernetes MOC]]
+- [[wiki/mocs/Kubernetes-목차|Kubernetes MOC]]
 - [[wiki/concepts/Provisioning|Provisioning]]
 - [[wiki/notes/kubernetes/Kubernetes---POD란|Kubernetes - POD란?]]

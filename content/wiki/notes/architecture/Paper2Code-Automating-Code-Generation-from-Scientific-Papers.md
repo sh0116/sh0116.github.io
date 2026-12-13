@@ -12,6 +12,7 @@ notion_id: "248172a5-56d6-8036-a4a1-fa5b646abfe8"
 notion_url: "https://www.notion.so/Paper2Code-Automating-Code-Generation-from-Scientific-Papers-248172a556d68036a4a1fa5b646abfe8"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/아키텍처와-기술-소개|아키텍처와 기술 소개]]"
 ---
 
 # 📄 Paper2Code: Automating Code Generation from Scientific Papers

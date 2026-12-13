@@ -12,6 +12,7 @@ notion_id: "249172a5-56d6-8011-ba23-f6cd4b926f87"
 notion_url: "https://www.notion.so/MXFP4-MoE-GPT-OSS-249172a556d68011ba23f6cd4b926f87"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/아키텍처와-기술-소개|아키텍처와 기술 소개]]"
 ---
 
 # MXFP4 MoE와 GPT-OSS 정리

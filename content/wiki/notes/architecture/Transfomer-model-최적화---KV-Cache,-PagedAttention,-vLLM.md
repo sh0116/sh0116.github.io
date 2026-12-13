@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-80a6-a551-ee4438accbfe"
 notion_url: "https://www.notion.so/Transfomer-model-KV-Cache-PagedAttention-vLLM-245172a556d680a6a551ee4438accbfe"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/아키텍처와-기술-소개|아키텍처와 기술 소개]]"
 ---
 
 # Transfomer model 최적화 - KV Cache, PagedAttention, vLLM 

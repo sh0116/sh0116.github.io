@@ -6,6 +6,7 @@ updated: 2026-12-13
 tags: [entity, protocol, mcp, llm]
 status: seed
 public: true
+up: "[[wiki/entities/_index|Entity Index]]"
 ---
 
 # The Model Context Protocol

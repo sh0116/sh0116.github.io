@@ -7,6 +7,7 @@ title: "PLC"
 created: 2026-05-30
 updated: 2026-07-07
 tags: [moc, wiki]
+up: "[[wiki/mocs/Knowledge Base|Knowledge Base]]"
 ---
 
 # PLC

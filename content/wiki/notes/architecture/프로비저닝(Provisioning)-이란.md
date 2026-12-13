@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-8023-8830-d9d33a6e1dc0"
 notion_url: "https://www.notion.so/Provisioning-245172a556d680238830d9d33a6e1dc0"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/아키텍처와-기술-소개|아키텍처와 기술 소개]]"
 ---
 
 # 프로비저닝(Provisioning) 이란? 

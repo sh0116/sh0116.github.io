@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-8036-b0d8-f3baed7f59f9"
 notion_url: "https://www.notion.so/Neural-Networks-MLP-Multilayer-Perceptron-245172a556d68036b0d8f3baed7f59f9"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/아키텍처와-기술-소개|아키텍처와 기술 소개]]"
 ---
 
 # Neural Networks 신경망 : MLP (Multilayer Perceptron) 

@@ -6,11 +6,12 @@ updated: 2026-12-13
 tags: [wiki, index, concepts]
 status: developing
 public: true
+up: "[[wiki/mocs/Knowledge Base|Knowledge Base]]"
 ---
 
 # Concept Index
 
-여러 노트에 반복해서 등장하는 원리, 패턴, 아키텍처, 설계 주제를 모은 개념 페이지 목록입니다. LLM 관련 노트 전체는 [[wiki/mocs/LLM|LLM]]에서 볼 수 있습니다.
+여러 노트에 반복해서 등장하는 원리, 패턴, 아키텍처, 설계 주제를 모은 개념 페이지 목록입니다. LLM 관련 노트 전체는 [[wiki/mocs/LLM-목차|LLM]]에서 볼 수 있습니다.
 
 ## Core Concepts
 

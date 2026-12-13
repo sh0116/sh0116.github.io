@@ -6,6 +6,7 @@ updated: 2026-12-13
 tags: [concept, formal-methods]
 status: seed
 public: true
+up: "[[wiki/concepts/_index|Concept Index]]"
 ---
 
 # Formal Methods

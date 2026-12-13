@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-8029-877f-f01b1ea0f675"
 notion_url: "https://www.notion.so/7-ID-245172a556d68029877ff01b1ea0f675"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/시스템-설계|시스템 설계]]"
 ---
 
 # 가상 면접 사례로 배우는 대규모 시스템 설계 기초 - 정리 7장 분산 시스템을 위한 유일 ID 생성기 설계 

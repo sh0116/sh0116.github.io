@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-81bd-810e-dd17f78be009"
 notion_url: "https://www.notion.so/AWS-VPC-PrivateLink-Network-Architecture-using-AWS-PrivateLink-SRE-1-245172a556d681bd810edd17f78be009"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/세미나|세미나]]"
 ---
 
 # AWS VPC PrivateLink를 이용한 네트워크 구성 전략 (Network Architecture using AWS PrivateLink) - 당근 SRE 밋업 1회

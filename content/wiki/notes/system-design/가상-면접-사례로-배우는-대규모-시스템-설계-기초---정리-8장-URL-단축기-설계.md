@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-80f2-b908-e13a3cbfce90"
 notion_url: "https://www.notion.so/8-URL-245172a556d680f2b908e13a3cbfce90"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/시스템-설계|시스템 설계]]"
 ---
 
 # 가상 면접 사례로 배우는 대규모 시스템 설계 기초 - 정리 8장 URL 단축기 설계 

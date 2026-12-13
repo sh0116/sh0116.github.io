@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-8068-8dd7-f3962237895e"
 notion_url: "https://www.notion.so/Golang-245172a556d680688dd7f3962237895e"
 type: note
 updated: 2026-12-13
+up: "[[wiki/mocs/아키텍처와-기술-소개|아키텍처와 기술 소개]]"
 ---
 
 # Golang 이란 

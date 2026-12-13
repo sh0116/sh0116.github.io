@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-80d3-8a48-f8521220df77"
 notion_url: "https://www.notion.so/Kubernetes-CoreDNS-245172a556d680d38a48f8521220df77"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/Kubernetes-목차|Kubernetes]]"
 ---
 
 # Kubernetes - CoreDNS 
@@ -33,7 +34,7 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/Kubernetes|Kubernetes]]
+- [[wiki/mocs/Kubernetes-목차|Kubernetes]]
 
 ## 정리 내용
 

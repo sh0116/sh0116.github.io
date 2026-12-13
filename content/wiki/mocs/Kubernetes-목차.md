@@ -7,6 +7,8 @@ title: "Kubernetes"
 created: 2026-05-30
 updated: 2026-12-13
 tags: [moc, wiki]
+aliases: ["wiki/mocs/Kubernetes"]
+up: "[[wiki/mocs/Knowledge Base|Knowledge Base]]"
 ---
 
 # Kubernetes
@@ -39,3 +41,4 @@ Kubernetes 세부 학습/실습 노트를 묶는 중심 MOC입니다.
 - [[wiki/notes/kubernetes/Kubernetes---Storage|Kubernetes - Storage (Rook-Ceph 포함)]]
 - [[wiki/notes/kubernetes/Kubernetes---VMware-네트워크-설정|Kubernetes - 실습 환경 구성 (VMware)]]
 - [[wiki/notes/kubernetes/Minikube-사용방법|Minikube 사용방법 ]]
+- [[wiki/notes/kubernetes/인프런-쿠버네티스-온라인-강의-실습-정리|[인프런] 쿠버네티스 온라인 강의 실습 정리]]

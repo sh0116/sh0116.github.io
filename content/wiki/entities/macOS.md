@@ -6,6 +6,7 @@ updated: 2026-05-31
 tags: [entity, os, macos]
 status: seed
 public: true
+up: "[[wiki/entities/_index|Entity Index]]"
 ---
 
 # macOS

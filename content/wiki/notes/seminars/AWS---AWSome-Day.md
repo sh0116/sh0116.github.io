@@ -13,6 +13,7 @@ notion_url: "https://www.notion.so/AWS-AWSome-Day-245172a556d68094b811e8eef0335a
 type: note
 updated: 2026-12-13
 aliases: ["wiki/notes/seminars/AWS-크레딧-사용-후기"]
+up: "[[wiki/mocs/세미나|세미나]]"
 ---
 
 # AWS - AWSome Day 

@@ -28,8 +28,8 @@ Personal knowledge base following LYT (Linking Your Thinking) methodology with p
 
 ## Core Concepts
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]: 기술 노트, 학습 기록, 구현 메모를 통합한 지식 베이스
-- [[wiki/mocs/Kubernetes|Kubernetes]]: Kubernetes 학습/실습 노트 묶음
-- [[wiki/mocs/LLM|LLM]]: LLM, vLLM, Transformer, GPT-OSS 관련 노트
+- [[wiki/mocs/Kubernetes-목차|Kubernetes]]: Kubernetes 학습/실습 노트 묶음
+- [[wiki/mocs/LLM-목차|LLM]]: LLM, vLLM, Transformer, GPT-OSS 관련 노트
 - [[wiki/mocs/시스템-설계|시스템 설계]]: 대규모 시스템 설계 학습 노트
 - [[wiki/mocs/아키텍처와-기술-소개|아키텍처와 기술 소개]]: Palantir, DataMesh, DevOps 등 기술 소개 노트
 - [[wiki/mocs/트러블슈팅|트러블슈팅]]: 블로그 글감으로 발전시킬 수 있는 해결 절차 노트

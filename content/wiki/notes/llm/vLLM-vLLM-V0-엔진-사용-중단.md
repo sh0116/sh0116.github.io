@@ -12,6 +12,7 @@ notion_id: "241172a5-56d6-80c1-928d-e798cec5a7ab"
 notion_url: "https://www.notion.so/vLLM-vLLM-V0-241172a556d680c1928de798cec5a7ab"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/LLM-목차|LLM]]"
 ---
 
 # [vLLM] vLLM V0 엔진 사용 중단 
@@ -33,7 +34,7 @@ LLM 기술 흐름과 구현 포인트를 비교하기 위한 기술 노트입니
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/LLM|LLM]]
+- [[wiki/mocs/LLM-목차|LLM]]
 
 ## 정리 내용
 

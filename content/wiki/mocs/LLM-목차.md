@@ -7,7 +7,8 @@ title: "LLM"
 created: 2026-05-30
 updated: 2026-12-13
 tags: [moc, wiki]
-aliases: ["wiki/concepts/LLM"]
+aliases: ["wiki/concepts/LLM", "wiki/mocs/LLM"]
+up: "[[wiki/mocs/Knowledge Base|Knowledge Base]]"
 ---
 
 # LLM

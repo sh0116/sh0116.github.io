@@ -12,6 +12,7 @@ notion_id: "24c172a5-56d6-80f8-a650-ea60ca6fd535"
 notion_url: "https://www.notion.so/Test-Time-Compute-Inverse-Scaling-24c172a556d680f8a650ea60ca6fd535"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/LLM-목차|LLM]]"
 ---
 
 # Test-Time Compute 역스케일링(Inverse Scaling) 요약과 실무 대응 가이드
@@ -33,7 +34,7 @@ LLM 기술 흐름과 구현 포인트를 비교하기 위한 기술 노트입니
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/LLM|LLM]]
+- [[wiki/mocs/LLM-목차|LLM]]
 
 ## 정리 내용
 

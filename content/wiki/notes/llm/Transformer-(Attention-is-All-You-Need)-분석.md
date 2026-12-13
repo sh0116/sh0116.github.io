@@ -13,6 +13,7 @@ notion_url: "https://www.notion.so/Transformer-Attention-is-All-You-Need-245172a
 type: note
 updated: 2026-12-13
 aliases: ["wiki/notes/architecture/Transformer-모델---Self-Attention"]
+up: "[[wiki/mocs/LLM-목차|LLM]]"
 ---
 
 # Transformer (Attention is All You Need) 분석 
@@ -33,7 +34,7 @@ RNN/Seq2Seq 구조의 한계(긴 거리 정보 손실, 병렬 처리 불가)에�
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/LLM|LLM]]
+- [[wiki/mocs/LLM-목차|LLM]]
 
 ## 정리 내용
 

@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-80cc-860d-d1113224e104"
 notion_url: "https://www.notion.so/Kubernetes-EndPoint-245172a556d680cc860dd1113224e104"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/Kubernetes-목차|Kubernetes]]"
 ---
 
 # Kubernetes - EndPoint 란? 
@@ -30,7 +31,7 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/Kubernetes|Kubernetes]]
+- [[wiki/mocs/Kubernetes-목차|Kubernetes]]
 
 ## 정리 내용
 

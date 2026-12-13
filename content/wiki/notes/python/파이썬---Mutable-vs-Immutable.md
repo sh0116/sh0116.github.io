@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-80fd-ac44-ec094ade73c0"
 notion_url: "https://www.notion.so/Mutable-vs-Immutable-245172a556d680fdac44ec094ade73c0"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/Python-목차|Python]]"
 ---
 
 # 파이썬 - Mutable vs Immutable 
@@ -33,7 +34,7 @@ Python Language
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/Python|Python]]
+- [[wiki/mocs/Python-목차|Python]]
 
 ## 정리 내용
 

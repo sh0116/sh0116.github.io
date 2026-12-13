@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-80fe-9dae-cf3e893fa97b"
 notion_url: "https://www.notion.so/SSH-RSA-245172a556d680fe9daecf3e893fa97b"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/트러블슈팅|트러블슈팅]]"
 ---
 
 # SSH 접속 시 RSA 충돌 문제 

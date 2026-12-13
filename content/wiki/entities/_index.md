@@ -6,6 +6,7 @@ updated: 2026-12-13
 tags: [wiki, index, entities]
 status: developing
 public: true
+up: "[[wiki/mocs/Knowledge Base|Knowledge Base]]"
 ---
 
 # Entity Index

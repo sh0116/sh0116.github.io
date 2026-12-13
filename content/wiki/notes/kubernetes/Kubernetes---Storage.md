@@ -13,6 +13,7 @@ notion_url: "https://www.notion.so/Kubernetes-Storage-245172a556d68085a3b6c20927
 type: note
 updated: 2026-12-13
 aliases: ["wiki/notes/kubernetes/Kubernetes---rook-ceph"]
+up: "[[wiki/mocs/Kubernetes-목차|Kubernetes]]"
 ---
 
 # Kubernetes - Storage 
@@ -31,7 +32,7 @@ aliases: ["wiki/notes/kubernetes/Kubernetes---rook-ceph"]
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/Kubernetes|Kubernetes]]
+- [[wiki/mocs/Kubernetes-목차|Kubernetes]]
 
 ## 관련 노트
 

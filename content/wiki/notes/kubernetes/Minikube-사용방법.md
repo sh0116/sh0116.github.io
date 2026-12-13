@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-8025-be5d-f58381572b72"
 notion_url: "https://www.notion.so/Minikube-245172a556d68025be5df58381572b72"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/Kubernetes-목차|Kubernetes]]"
 ---
 
 # Minikube 사용방법 
@@ -33,7 +34,7 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/Kubernetes|Kubernetes]]
+- [[wiki/mocs/Kubernetes-목차|Kubernetes]]
 
 ## 정리 내용
 

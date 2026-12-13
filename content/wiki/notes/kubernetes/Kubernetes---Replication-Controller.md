@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-8088-ae3f-d30f74351dce"
 notion_url: "https://www.notion.so/Kubernetes-Replication-Controller-245172a556d68088ae3fd30f74351dce"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/Kubernetes-목차|Kubernetes]]"
 ---
 
 # Kubernetes - Replication Controller 
@@ -33,7 +34,7 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/Kubernetes|Kubernetes]]
+- [[wiki/mocs/Kubernetes-목차|Kubernetes]]
 
 ## 정리 내용
 

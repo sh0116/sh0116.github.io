@@ -6,6 +6,7 @@ updated: 2026-12-13
 tags: [entity, platform, paper]
 status: seed
 public: true
+up: "[[wiki/entities/_index|Entity Index]]"
 ---
 
 # arXiv

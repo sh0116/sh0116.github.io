@@ -13,6 +13,7 @@ notion_url: "https://www.notion.so/Kubernetes-VMware-245172a556d6805bbcf2f474548
 type: note
 updated: 2026-12-13
 aliases: ["wiki/notes/kubernetes/kubernetes---windows-환경설정", "wiki/notes/kubernetes/Kubernetes---Local(VM)에서-Worker-Node-추가"]
+up: "[[wiki/mocs/Kubernetes-목차|Kubernetes]]"
 ---
 
 # Kubernetes - 실습 환경 구성 (VMware)
@@ -31,7 +32,7 @@ Windows PC에서 VMware로 쿠버네티스 실습 클러스터를 만드는 과�
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/Kubernetes|Kubernetes]]
+- [[wiki/mocs/Kubernetes-목차|Kubernetes]]
 
 ## 정리 내용
 

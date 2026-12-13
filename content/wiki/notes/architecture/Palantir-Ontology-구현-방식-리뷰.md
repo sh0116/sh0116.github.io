@@ -12,6 +12,7 @@ notion_id: "2b4172a5-56d6-80f5-9088-ecbd6b8310a9"
 notion_url: "https://www.notion.so/Palantir-Ontology-2b4172a556d680f59088ecbd6b8310a9"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/아키텍처와-기술-소개|아키텍처와 기술 소개]]"
 ---
 
 # Palantir Ontology 구현 방식 리뷰

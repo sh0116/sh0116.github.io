@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-80eb-a43a-ea87e3e13745"
 notion_url: "https://www.notion.so/Scaling-LLM-Test-Time-Compute-Optimally-can-be-More-Effective-than-Scaling-Model-Parameters-245172a556d680eba43aea87e3e13745"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/LLM-목차|LLM]]"
 ---
 
 # Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters 논문 리뷰
@@ -33,7 +34,7 @@ LLM 기술 흐름과 구현 포인트를 비교하기 위한 기술 노트입니
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/LLM|LLM]]
+- [[wiki/mocs/LLM-목차|LLM]]
 
 ## 정리 내용
 

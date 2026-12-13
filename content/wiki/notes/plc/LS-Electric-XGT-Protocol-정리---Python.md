@@ -12,6 +12,7 @@ notion_id: "25d172a5-56d6-8052-8d22-dab40dd3615a"
 notion_url: "https://www.notion.so/LS-Electric-XGT-Protocol-Python-25d172a556d680528d22dab40dd3615a"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/PLC|PLC]]"
 ---
 
 # LS Electric XGT Protocol 정리 - Python

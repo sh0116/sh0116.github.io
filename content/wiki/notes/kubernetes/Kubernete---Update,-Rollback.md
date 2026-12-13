@@ -12,6 +12,7 @@ notion_id: "245172a5-56d6-806b-8b6d-dfc14356d62e"
 notion_url: "https://www.notion.so/Kubernete-Update-Rollback-245172a556d6806b8b6ddfc14356d62e"
 type: note
 updated: 2026-07-07
+up: "[[wiki/mocs/Kubernetes-목차|Kubernetes]]"
 ---
 
 # Kubernete - Update, Rollback
@@ -33,7 +34,7 @@ Kubernetes 큰 주제 아래에서 세부 개념과 실습 절차를 연결하�
 ## 지식 그래프
 
 - [[wiki/mocs/Knowledge Base|Knowledge Base]]
-- [[wiki/mocs/Kubernetes|Kubernetes]]
+- [[wiki/mocs/Kubernetes-목차|Kubernetes]]
 
 ## 정리 내용
 
