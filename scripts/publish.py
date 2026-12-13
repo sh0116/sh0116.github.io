@@ -41,7 +41,20 @@ BLOCK = {
     "tailscale-host": r"\.ts\.net\b",
     "tailscale-ip": r"\b100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.\d{1,3}\.\d{1,3}\b",
     "private-email": r"[\w.+-]+@(naver|gmail|daum|kakao)\.com",
+    "data-path": r"(?<![\w.])/datasets?/",
+    "phone-kr": r"(?<!\d)(01[016789]|02|0[3-6][1-5]|070)[- .]\d{3,4}[- .]\d{4}(?!\d)",
+    "private-ip": r"\b(10\.\d{1,3}|192\.168|172\.(1[6-9]|2\d|3[01]))\.\d{1,3}\.\d{1,3}\b",
 }
+# Patterns that would themselves reveal something (company or internal system names) stay
+# outside this public repo: one "<name> <regex>" per line, '#' starts a comment.
+PRIVATE_BLOCK = Path(os.environ.get("PUBLISH_BLOCK_PRIVATE",
+                                    Path.home() / ".config" / "morning-report" / "block-private.txt"))
+if PRIVATE_BLOCK.exists():
+    for _line in PRIVATE_BLOCK.read_text().splitlines():
+        _line = _line.strip()
+        if _line and not _line.startswith("#"):
+            _name, _, _rx = _line.partition(" ")
+            BLOCK[f"private:{_name}"] = _rx.strip()
 BLOCK_RE = {k: re.compile(v) for k, v in BLOCK.items()}
 
 FM_RE = re.compile(r"\A---\n(.*?)\n---\n", re.S)

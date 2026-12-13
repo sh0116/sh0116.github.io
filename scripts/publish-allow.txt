@@ -1,0 +1,2 @@
+notes/kubernetes/Kubernetes---VMware-네트워크-설정.md  private-ip  # VMware lab network example (192.168.75.x), reviewed 2026-12-13
+notes/plc/LS-Electric-XGT-Protocol-정리---Python.md  private-ip  # PLC example address in sample code, reviewed 2026-12-13
